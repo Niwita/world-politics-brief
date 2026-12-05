@@ -1,0 +1,17 @@
+[
+  {"k": "bbc",  "o": "BBC News",              "t": "politics", "u": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"k": "gdn",  "o": "The Guardian",          "t": "politics", "u": "https://www.theguardian.com/world/rss"},
+  {"k": "nyt",  "o": "The New York Times",    "t": "politics", "u": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"},
+  {"k": "alj",  "o": "Al Jazeera",            "t": "politics", "u": "https://www.aljazeera.com/xml/rss/all.xml"},
+  {"k": "dw",   "o": "DW",                    "t": "politics", "u": "https://rss.dw.com/rdf/rss-en-world"},
+  {"k": "f24",  "o": "France 24",             "t": "politics", "u": "https://www.france24.com/en/rss"},
+  {"k": "eur",  "o": "Euronews",              "t": "politics", "u": "https://www.euronews.com/rss?level=theme&name=news"},
+  {"k": "npr",  "o": "NPR",                   "t": "politics", "u": "https://feeds.npr.org/1004/rss.xml"},
+  {"k": "sky",  "o": "Sky News",              "t": "politics", "u": "https://feeds.skynews.com/feeds/rss/world.xml"},
+  {"k": "cbs",  "o": "CBS News",              "t": "politics", "u": "https://www.cbsnews.com/latest/rss/world"},
+  {"k": "ars",  "o": "Ars Technica",          "t": "ai",       "u": "https://arstechnica.com/ai/feed/"},
+  {"k": "vrg",  "o": "The Verge",             "t": "ai",       "u": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
+  {"k": "tc",   "o": "TechCrunch",            "t": "ai",       "u": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+  {"k": "mit",  "o": "MIT Technology Review", "t": "ai",       "u": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
+  {"k": "vb",   "o": "VentureBeat",           "t": "ai",       "u": "https://venturebeat.com/category/ai/feed/"}
+]
