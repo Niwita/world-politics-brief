@@ -1,10 +1,386 @@
 {
-"updated": 1796519053503,
+"updated": 1796547730408,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+"u": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+"ts": 1796547194000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+"u": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+"ts": 1796546286000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Israel's Eisenkot races to form government as Sunday deadline looms",
+"u": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+"ts": 1796545942000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+"u": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+"ts": 1796545695000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "British businessman released after 18 years’ imprisonment in Dubai",
+"u": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+"ts": 1796545576000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+"u": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+"ts": 1796544896000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Hamas military chief killed in overnight Gaza strike, says IDF",
+"u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+"ts": 1796544835000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+"ts": 1796544494000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+"u": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+"ts": 1796544330000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+"u": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+"ts": 1796544050000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+"u": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+"ts": 1796543160000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Israel says its forces killed head of Hamas' military wing in Gaza",
+"u": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+"ts": 1796542762000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+"u": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+"ts": 1796542059000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+"u": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+"ts": 1796541290000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+"u": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+"ts": 1796540449000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Netanyahu’s embrace of the far right may bring his demise",
+"u": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+"ts": 1796540436000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Children in war zones cannot wait for another anniversary",
+"u": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+"ts": 1796539877000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "US military carries out execution of Fort Hood attacker by firing squad",
+"u": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+"ts": 1796539873000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+"u": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+"ts": 1796538800000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+"u": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+"ts": 1796538201000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+"u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+"ts": 1796537878000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+"u": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+"ts": 1796537729000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Germany is desperately seeking its fighter jet of the future",
+"u": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
+"ts": 1796537400000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+"u": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+"ts": 1796536848000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+"u": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+"ts": 1796536846000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 6th, 2026 – Morning",
+"u": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
+"ts": 1796536832000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Barrow seeking third term in Gambia's presidential election",
+"u": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+"ts": 1796536560000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+"ts": 1796536096000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+"u": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+"ts": 1796535929000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+"u": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+"ts": 1796534115000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+"u": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+"ts": 1796533271000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+"u": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+"ts": 1796533270000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Albanian prosecutors probe former defence minister for corruption",
+"u": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+"ts": 1796530313000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+"u": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+"ts": 1796529329000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+"u": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+"ts": 1796528401000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+"u": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+"ts": 1796527591000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Three foreigners among eight killed in militant attack on Pakistan mine",
+"u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+"ts": 1796527281000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Surfer dies in shark attack in eastern Australia",
+"u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+"ts": 1796526285000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+"ts": 1796525462000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+"u": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+"ts": 1796524756000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Human remains found after shark attacks surfer in Australia",
+"u": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+"ts": 1796524200000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+"u": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+"ts": 1796524096000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Grenade injures Lebanese security forces during Hezbollah protests",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+"ts": 1796523596000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+"u": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+"ts": 1796522536000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+"ts": 1796522438000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "France to slash Russian tourist visas by half in 2027",
+"u": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+"ts": 1796520714000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "New Yorkers march to honour Chinese chef killed in subway attack",
+"u": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+"ts": 1796519095000
+},
 {
 "k": "alj",
 "o": "Al Jazeera",
@@ -17,7 +393,7 @@
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
-"h": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+"h": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
 "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
 "ts": 1796515200000
 },
@@ -25,7 +401,7 @@
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
-"h": "MI6 chief warns of 'Russian lies' boosted by AI set to sway key elections",
+"h": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
 "u": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
 "ts": 1796515200000
 },
@@ -38,28 +414,12 @@
 "ts": 1796514467000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-"u": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-"ts": 1796514090000
-},
-{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
 "h": "Bethlehem Christmas tree lights up during troubled times",
 "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
 "ts": 1796513985000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "British businessman released after 18 years’ imprisonment in Dubai",
-"u": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-"ts": 1796513670000
 },
 {
 "k": "alj",
@@ -81,17 +441,17 @@
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
-"h": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-"u": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-"ts": 1796512321000
+"h": "12/5: CBS Weekend News",
+"u": "https://www.cbsnews.com/video/120526-cbs-weekend-news/",
+"ts": 1796513400000
 },
 {
-"k": "bbc",
-"o": "BBC News",
+"k": "cbs",
+"o": "CBS News",
 "t": "politics",
-"h": "Three foreigners among eight killed in militant attack on Pakistan mine",
-"u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-"ts": 1796512191000
+"h": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+"u": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+"ts": 1796512320000
 },
 {
 "k": "bbc",
@@ -102,20 +462,20 @@
 "ts": 1796511541000
 },
 {
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-"u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-"ts": 1796510948000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
 "h": "Brooklyn art space faces backlash after hosting Palantir holiday party",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
 "ts": 1796510945000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Downing of U.S. fighter jet under investigation as friendly fire incident",
+"u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+"ts": 1796510940000
 },
 {
 "k": "npr",
@@ -134,20 +494,12 @@
 "ts": 1796510306000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-"u": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-"ts": 1796508978000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
 "u": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-"ts": 1796508490000
+"ts": 1796508491000
 },
 {
 "k": "cbs",
@@ -158,68 +510,12 @@
 "ts": 1796508290000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Two men die during Channel crossing, taking toll to three in two days",
-"u": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-"ts": 1796508109000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "US military executes Fort Hood attacker by firing squad",
 "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
 "ts": 1796507309000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-"u": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-"ts": 1796507195000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-"u": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-"ts": 1796507071000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Al Mayadeen correspondent struck by rubber bullets live on air",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
-"ts": 1796506634000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "One Australian hostage killed by militants in Pakistan mine attack",
-"u": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-"ts": 1796506052000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran’s national identity in the face of the US-Israeli War",
-"u": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-"ts": 1796505099000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Man United fans block team bus, delaying Coventry match",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
-"ts": 1796503922000
 },
 {
 "k": "bbc",
@@ -236,30 +532,6 @@
 "h": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
 "u": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
 "ts": 1796503207000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-"ts": 1796502880000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-"ts": 1796502862000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hezbollah supporters block roads in protest over disarmament",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-"ts": 1796502674000
 },
 {
 "k": "eur",
@@ -294,28 +566,12 @@
 "ts": 1796501796000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Is Iran’s influence weakening in Iraq?",
-"u": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-"ts": 1796501201000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
 "h": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
 "u": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
 "ts": 1796500860000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-"u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-"ts": 1796500603000
 },
 {
 "k": "vrg",
@@ -326,36 +582,12 @@
 "ts": 1796500360000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "December 6 deadline looms for Israel’s government: Where do things stand?",
-"u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-"ts": 1796499777000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
-"ts": 1796499640000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
 "u": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
 "ts": 1796499617000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-"u": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-"ts": 1796499328000
 },
 {
 "k": "cbs",
@@ -366,12 +598,12 @@
 "ts": 1796499300000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "f24",
+"o": "France 24",
 "t": "politics",
-"h": "Doha Forum 2026: Can global trust be rebuilt?",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-"ts": 1796499250000
+"h": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+"u": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+"ts": 1796498840000
 },
 {
 "k": "f24",
@@ -382,30 +614,6 @@
 "ts": 1796498840000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-"u": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-"ts": 1796498693000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Nine killed in Baloch separatist attack on Pakistan mine",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-"ts": 1796498259000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Massive fire engulfs two warehouses in St Louis",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-"ts": 1796497572000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -414,26 +622,10 @@
 "ts": 1796497455000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-"u": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-"ts": 1796497235000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-"u": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-"ts": 1796497233000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
-"h": "Hezbollah says it is launching political movement to defend its existence",
+"h": "Hezbollah says it is launching political campaign to defend its existence",
 "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
 "ts": 1796496901000
 },
@@ -460,14 +652,6 @@
 "h": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
 "u": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
 "ts": 1796493321000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-"u": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-"ts": 1796490937000
 },
 {
 "k": "eur",
@@ -702,14 +886,6 @@
 "ts": 1796478563000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-"u": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-"ts": 1796478554000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -774,44 +950,12 @@
 "ts": 1796475502000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "French protesters rally against banquets accused of fostering far-right ideas",
-"u": "https://www.france24.com/en/france/20261205-french-protesters-rally-against-banquets-accused-of-fostering-far-right-ideas",
-"ts": 1796474961000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Our reporters look back at the Arab springs – FRANCE 24's 20th anniversary",
-"u": "https://www.france24.com/en/video/20261205-our-reporters-look-back-at-the-arab-springs-%E2%80%93-france-24-s-20th-anniversary",
-"ts": 1796473502000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
-"u": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
-"ts": 1796473040000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
 "h": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
 "u": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
 "ts": 1796472000000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Trump picks Waltz as press secretary despite Signal chat scandal",
-"u": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal",
-"ts": 1796471994000
 },
 {
 "k": "eur",
@@ -870,14 +1014,6 @@
 "ts": 1796468407000
 },
 {
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Barrow seeking third term in Gambia's presidential election",
-"u": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-"ts": 1796468160000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
@@ -894,14 +1030,6 @@
 "ts": 1796465048000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-"u": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
-"ts": 1796464824000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -915,7 +1043,7 @@
 "t": "politics",
 "h": "Israel Says It Killed 6 Armed Militants in Southern Syria",
 "u": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-"ts": 1796464271000
+"ts": 1796464272000
 },
 {
 "k": "eur",
@@ -1070,14 +1198,6 @@
 "ts": 1796446868000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "At least two Australians among miners taken hostage in Pakistan",
-"u": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-"ts": 1796445978000
-},
-{
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
@@ -1100,14 +1220,6 @@
 "h": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
 "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
 "ts": 1796442488000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-"u": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-"ts": 1796442246000
 },
 {
 "k": "bbc",
@@ -1236,14 +1348,6 @@
 "h": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
 "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
 "ts": 1796418162000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "Donald Trump posthumously pardons singer Billie Holiday",
-"u": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
-"ts": 1796417760000
 },
 {
 "k": "ars",
@@ -1510,14 +1614,6 @@
 "ts": 1796396102000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
-"u": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
-"ts": 1796395945000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
@@ -1540,14 +1636,6 @@
 "h": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
 "u": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
 "ts": 1796393690000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Footage shows man pulling unconscious biker off tracks seconds before train",
-"u": "https://www.euronews.com/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train",
-"ts": 1796392989000
 },
 {
 "k": "gdn",
@@ -1598,14 +1686,6 @@
 "ts": 1796389200000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Doha Forum 2026 to debate world's crises as Iran war reshapes the Gulf and Middle East",
-"u": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-"ts": 1796388914000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -1628,14 +1708,6 @@
 "h": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
 "u": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
 "ts": 1796387932000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-"u": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-"ts": 1796386911000
 },
 {
 "k": "npr",
@@ -1676,70 +1748,6 @@
 "h": "They left Iraq for a better life. They died on the front lines of Russia's war",
 "u": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
 "ts": 1796378400000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Faced with overcrowded prisons, Europe is releasing inmates early",
-"u": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-world-4025-rdf",
-"ts": 1796375340000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Head of Nobel Peace Prize committee won't get second term in rare move",
-"u": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-"ts": 1796368354000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-"u": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-"ts": 1796367639000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-"u": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-"ts": 1796365942000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "Five die at Russian nuclear arms centre",
-"u": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
-"ts": 1796365380000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Prepping Goes Mainstream",
-"u": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-"ts": 1796362608000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-"u": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-"ts": 1796361888000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-"u": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-"ts": 1796360475000
 }
 ]
 }
