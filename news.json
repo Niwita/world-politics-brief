@@ -1,25 +1,1265 @@
 {
-"updated": 1797214531009,
+"updated": 1797270366058,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+"u": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+"ts": 1797269821000
+},
+{
+"k": "eur",
+"o": "Euronews",
 "t": "politics",
-"h": "Israeli teens confronted after spitting at Armenian monastery",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-"ts": 1797214347000
+"h": "Can trust between nations be rebuilt? Leaders seek answers in Doha",
+"u": "https://www.euronews.com/2026/12/14/can-trust-between-nations-be-rebuilt-leaders-seek-answers-in-doha",
+"ts": 1797269625000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
+"u": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+"ts": 1797269569000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Serbian residents return to devastated homes after deadly factory blasts",
+"u": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+"ts": 1797269006000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
+"u": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+"ts": 1797268749000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Japanese choose 'storm' as nation's word of the year",
+"u": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+"ts": 1797268620000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "What to know as G20 summit kicks off at Trump's Doral resort",
+"u": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+"ts": 1797268525000
 },
 {
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
-"h": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
-"ts": 1797214226000
+"h": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+"ts": 1797268512000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+"u": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+"ts": 1797268491000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
+"u": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+"ts": 1797267649000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 14th, 2026 – Evening",
+"u": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-evening",
+"ts": 1797267626000
+},
+{
+"k": "ars",
+"o": "Ars Technica",
+"t": "ai",
+"h": "The free Gemini Agent begins rolling out in Gemini app today",
+"u": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+"ts": 1797267604000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "Google’s new Gemini agent takes on Muse and Instinct",
+"u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+"ts": 1797267600000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
+"u": "https://www.euronews.com/video/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity",
+"ts": 1797267288000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "Gemini AI is getting a Muse-like agentic makeover",
+"u": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+"ts": 1797266948000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "India says sailors missing after attack on UAE boat near Oman",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+"ts": 1797266545000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+"u": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+"ts": 1797266398000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "French regulator fines CNews record 650,000 euros over broadcasts",
+"u": "https://www.france24.com/en/live-news/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts",
+"ts": 1797266367000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "French Greens back France Unbowed Mélenchon for president",
+"u": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
+"ts": 1797266279000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+"u": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+"ts": 1797265399000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Live: Putin denies Russian 'invasion' of Ukraine in G20 remarks",
+"u": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+"ts": 1797265266000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Earthquake in northwestern China kills scores",
+"u": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+"ts": 1797264930000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+"u": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+"ts": 1797264830000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+"u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+"ts": 1797264182000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israel’s new prime minister announces October 7 investigation",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+"ts": 1797264151000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "At least 13 killed in armed attack in Colombia, president says",
+"u": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+"ts": 1797263953000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Japan’s Leader Seeks to Talk Defense With Trump",
+"u": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+"ts": 1797263888000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Inside Ecuador's war on drugs",
+"u": "https://www.cbsnews.com/video/inside-ecuadors-war-on-drugs/",
+"ts": 1797263745000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+"u": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+"ts": 1797263699000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Why Did We Evolve to Dream? Scientists Want to Know.",
+"u": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+"ts": 1797263599000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Several killed as five-storey building collapses in DR Congo",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+"ts": 1797262968000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "New documentary highlights The Gambia's battle over FGM",
+"u": "https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm",
+"ts": 1797262958000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+"u": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+"ts": 1797262817000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+"u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+"ts": 1797262535000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "EU split over Russian tourism ban – as it happened",
+"u": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+"ts": 1797262409000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Russia agrees additional holiday pause in hostilities against Ukraine",
+"u": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+"ts": 1797262287000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+"u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+"ts": 1797261922000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
+"u": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
+"ts": 1797261768000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "OpenAI’s new water and power numbers are missing the big picture",
+"u": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+"ts": 1797261407000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "School meals in Sudan become scarce, sparking fears about children’s health",
+"u": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+"ts": 1797261327000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Russia confirms three holiday ceasefires in Ukraine",
+"u": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+"ts": 1797261171000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "When dialogue takes courage: DW in Tanzania",
+"u": "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf",
+"ts": 1797261120000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Families of Detained Scholars in China Look to Trump",
+"u": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+"ts": 1797260775000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "Stack Overflow’s boss insists it isn’t dying",
+"u": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+"ts": 1797260750000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally",
+"u": "https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally",
+"ts": 1797260735000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Israel's new government approves official inquiry to Oct. 7 attack",
+"u": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
+"ts": 1797260713000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+"u": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+"ts": 1797260623000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "New Israeli foreign minister vows government will change",
+"u": "https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/",
+"ts": 1797260591000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Serbia: Barić residents return to homes devastated by factory explosions",
+"u": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
+"ts": 1797260511000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+"u": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+"ts": 1797260219000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+"u": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+"ts": 1797259997000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Wamen and Céline Dessberg on their multicultural musical identities",
+"u": "https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities",
+"ts": 1797259955000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "War in Ukraine: The underground battle inside abandoned gas pipelines",
+"u": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+"ts": 1797259935000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
+"u": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
+"ts": 1797259852000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
+"u": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
+"ts": 1797259845000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "At least 62 killed in strong earthquake in China",
+"u": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+"ts": 1797259740000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
+"u": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
+"ts": 1797259735000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Protests erupt in Israel as Gadi Eisenkot becomes new prime minister",
+"u": "https://www.cbsnews.com/video/protests-erupt-in-israel-as-gadi-eisenkot-becomes-new-prime-minister/",
+"ts": 1797259389000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+"u": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+"ts": 1797258894000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "David Lisnard: The 2027 French presidential hopeful rising in the polls",
+"u": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
+"ts": 1797258858000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Global leaders gather in Florida for Trump-hosted G20 summit",
+"u": "https://www.cbsnews.com/video/global-leaders-gather-in-florida-for-trump-hosted-g20-summit/",
+"ts": 1797258606000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "India's young traders are betting on quick money, big risks",
+"u": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf",
+"ts": 1797258600000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
+"u": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss",
+"ts": 1797257928000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+"u": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+"ts": 1797257824000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Serbia blast is latest at a European arms factory: What’s going on?",
+"u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+"ts": 1797257803000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+"u": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+"ts": 1797257729000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+"u": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+"ts": 1797257573000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+"ts": 1797257509000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+"u": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+"ts": 1797257496000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+"u": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+"ts": 1797257265000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "French PM survives dual no-confidence votes over proposed budget plan",
+"u": "https://www.france24.com/en/france/20261214-french-pm-survives-dual-no-confidence-votes-over-proposed-budget-plan",
+"ts": 1797257034000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Drone attack on Sudan’s capital Khartoum kills one",
+"u": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+"ts": 1797256938000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+"u": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+"ts": 1797256856000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+"u": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
+"ts": 1797256854000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
+"u": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
+"ts": 1797256853000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+"u": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+"ts": 1797256853000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+"u": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
+"ts": 1797256765000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hezbollah supporters block access to Lebanon’s central bank",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+"ts": 1797256598000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Dozens of Miners Missing After Deadly Blast in India",
+"u": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+"ts": 1797256492000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "LIVE: G20 summit kicks off in Florida with some missing leaders",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+"ts": 1797256174000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "The minimalist phones are starting to figure it out",
+"u": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+"ts": 1797255949000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Japan sentences remote ringleader of tokuryū crime gang to death",
+"u": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+"ts": 1797255909000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
+"u": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
+"ts": 1797255884000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+"u": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+"ts": 1797255219000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Earthquake in Northwest China Kills at Least 62",
+"u": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+"ts": 1797254889000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Ruins smoulder in Serbian town, two days after blast",
+"u": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+"ts": 1797254240000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+"u": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+"ts": 1797253896000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+"u": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+"ts": 1797253557000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.K. accuses Russia of energy sector cyberattack",
+"u": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+"ts": 1797252274000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Uzbekistan seeks closer US ties and eyes new routes to Europe ahead of G20",
+"u": "https://www.euronews.com/2026/12/14/uzbekistan-seeks-closer-us-ties-and-eyes-new-routes-to-europe-ahead-of-g20",
+"ts": 1797252246000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+"u": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+"ts": 1797252160000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Xi Warns Europe Not to Try to Cut China Out",
+"u": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+"ts": 1797252046000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+"u": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+"ts": 1797251804000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+"u": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+"ts": 1797251785000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+"u": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+"ts": 1797251682000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Man who remotely orchestrated robberies sentenced to death",
+"u": "https://www.cbsnews.com/news/crime-boss-robberies-sentenced-to-death-japan/",
+"ts": 1797251397000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Players attack referee at a Uganda match over a decision dispute",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+"ts": 1797251032000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+"u": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+"ts": 1797250165000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+"u": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
+"ts": 1797250127000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+"u": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+"ts": 1797249959000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Actors and influencers in China see their faces stolen for AI content",
+"u": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
+"ts": 1797249780000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+"u": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+"ts": 1797249722000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+"u": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
+"ts": 1797249660000
+},
+{
+"k": "ars",
+"o": "Ars Technica",
+"t": "ai",
+"h": "AI vultures devour remains of bankrupt companies and feast on employee data",
+"u": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+"ts": 1797249659000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+"u": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+"ts": 1797249622000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+"u": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+"ts": 1797249515000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+"u": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+"ts": 1797249242000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hospital struck in Taiz as fighting intensifies across Yemen",
+"u": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+"ts": 1797248912000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
+"u": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
+"ts": 1797248707000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israeli activist takes a stand against occupation by refusing army service",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
+"ts": 1797248617000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+"u": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+"ts": 1797248420000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
+"u": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
+"ts": 1797248144000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Trump gathers world leaders in Florida for G20 summit, Zelensky not invited",
+"u": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited",
+"ts": 1797248043000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Born Into Yemen’s War",
+"u": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+"ts": 1797247753000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+"u": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+"ts": 1797247676000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "French PM faces new confidence votes in budget battle",
+"u": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
+"ts": 1797247506000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation and food prices surge 114%",
+"u": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+"ts": 1797247233000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israeli cabinet approves state inquiry into October 7 attack failures",
+"u": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+"ts": 1797246312000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "British tourist shot in Krakow reveals he still has bullet fragments in chest",
+"u": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701",
+"ts": 1797246060000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Six killed in military helicopter crash in Indonesia",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
+"ts": 1797246020000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 14th, 2026 – Midday",
+"u": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday",
+"ts": 1797246015000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Israel's government backs state inquiry into 7 October 2023 security failures",
+"u": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+"ts": 1797245818000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+"u": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+"ts": 1797245744000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Fred Vasseur resigns as Ferrari Formula One team principal",
+"u": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
+"ts": 1797245588000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Kazakhstan marks 35 years of independence with horse festival and Quidditch show",
+"u": "https://www.euronews.com/video/2026/12/14/kazakhstan-marks-35-years-of-independence-with-horse-festival-and-quidditch-show",
+"ts": 1797244888000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why has Iran struck Kuwait’s airbase again?",
+"u": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+"ts": 1797244730000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+"u": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+"ts": 1797244296000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+"u": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+"ts": 1797244059000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Denmark: Floating lights and choirs celebrate Saint Lucia Day",
+"u": "https://www.euronews.com/video/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day",
+"ts": 1797244040000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+"u": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+"ts": 1797243899000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+"u": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+"ts": 1797243594000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+"u": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+"ts": 1797242483000
+},
+{
+"k": "mit",
+"o": "MIT Technology Review",
+"t": "ai",
+"h": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+"u": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+"ts": 1797242400000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+"u": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+"ts": 1797242274000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Eisenkot vows to destroy or disarm Hamas within 18 months as group dismisses collapse",
+"u": "https://www.euronews.com/2026/12/14/eisenkot-vows-to-destroy-or-disarm-hamas-within-18-months-as-group-dismisses-collapse",
+"ts": 1797240659000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+"u": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
+"ts": 1797240084000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Scores killed as earthquake strikes mountainous Chinese region",
+"u": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+"ts": 1797239992000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Burnham says he will call out Putin if he joins G20 via video",
+"u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+"ts": 1797239749000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Trump's Florida G20 summit begins Monday with some notable absences",
+"u": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+"ts": 1797239001000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+"u": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+"ts": 1797237340000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
+"u": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
+"ts": 1797237335000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+"u": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
+"ts": 1797235548000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+"u": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+"ts": 1797234847000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Race to find survivors as dozens feared trapped in India coal mine",
+"u": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+"ts": 1797231465000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Donald Trump floats daughter Ivanka as next ambassador to the UN, she declines",
+"u": "https://www.euronews.com/2026/12/14/donald-trump-floats-daughter-ivanka-as-next-ambassador-to-the-un-she-declines",
+"ts": 1797231355000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+"u": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+"ts": 1797230784000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
+"u": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+"ts": 1797229136000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
+"u": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
+"ts": 1797228526000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 14th, 2026 – Morning",
+"u": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning",
+"ts": 1797228032000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "A Chance for a U.S.-Israel Reset",
+"u": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+"ts": 1797226677000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "How Germany's strict organ donation rules leave patients waiting",
+"u": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-world-4025-rdf",
+"ts": 1797225900000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+"u": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+"ts": 1797225555000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Trump to host new Israeli PM in Florida next week",
+"u": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+"ts": 1797225478000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+"u": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+"ts": 1797224427000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+"u": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+"ts": 1797224425000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
+"u": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+"ts": 1797223704000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+"u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+"ts": 1797219548000
 },
 {
 "k": "cbs",
@@ -27,55 +1267,15 @@
 "t": "politics",
 "h": "Latest developments after deadly factory explosions in Serbia",
 "u": "https://www.cbsnews.com/video/latest-developments-deadly-factory-explosions-serbia/",
-"ts": 1797213672000
+"ts": 1797213660000
 },
 {
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
-"h": "16 dead in earthquake in north-west China - state media",
-"u": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-"ts": 1797213649000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
-"u": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-"ts": 1797213443000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-"u": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
-"ts": 1797212308000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "One person killed in shooting at Indiana mall, with suspect still at large",
-"u": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-"ts": 1797211834000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
-"u": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-"ts": 1797211819000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
-"u": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-"ts": 1797211654000
+"h": "Bondi surf lifesavers reflect on first anniversary of shooting",
+"u": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+"ts": 1797212717000
 },
 {
 "k": "gdn",
@@ -86,46 +1286,6 @@
 "ts": 1797211442000
 },
 {
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "What to know as Trump prepares to host G20 summit at Doral resort",
-"u": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-"ts": 1797211179000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Burnham will call out Putin if he joins G20 via video",
-"u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-"ts": 1797211118000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
-"u": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
-"ts": 1797210850000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Democrats announce Philadelphia as pick for 2028 presidential convention",
-"u": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
-"ts": 1797209450000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
-"u": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-"ts": 1797208802000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -134,100 +1294,20 @@
 "ts": 1797208777000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "bbc",
+"o": "BBC News",
 "t": "politics",
-"h": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-"u": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-"ts": 1797208735000
+"h": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+"u": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+"ts": 1797208092000
 },
 {
-"k": "f24",
-"o": "France 24",
+"k": "cbs",
+"o": "CBS News",
 "t": "politics",
-"h": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
-"u": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
-"ts": 1797208453000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Satellite images show devastation of Serbia blast",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-"ts": 1797207826000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-"u": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-"ts": 1797207638000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-"u": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-"ts": 1797206757000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
-"u": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
-"ts": 1797206746000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
-"u": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-"ts": 1797206510000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
-"u": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-"ts": 1797206465000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
-"u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+"h": "12/13/2026: Dario Amodei; Cocaine Wars; The Louvre Lift",
+"u": "https://www.cbsnews.com/video/60minutes-2026-12-13/",
 "ts": 1797206400000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Democrats choose Philadelphia to host the party's 2028 national convention",
-"u": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-"ts": 1797206124000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "7 year old boy recounts 73 days in ICE detention",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
-"ts": 1797205810000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
-"u": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
-"ts": 1797205032000
 },
 {
 "k": "bbc",
@@ -238,36 +1318,12 @@
 "ts": 1797204851000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
+"k": "cbs",
+"o": "CBS News",
 "t": "politics",
-"h": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-"u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-"ts": 1797201866000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-"u": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-"ts": 1797201572000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Burnham rules out Scottish-style model for English social care system",
-"u": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
-"ts": 1797201015000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
-"u": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
-"ts": 1797200942000
+"h": "12/13: CBS Weekend News",
+"u": "https://www.cbsnews.com/video/121326-cbs-weekend-news/",
+"ts": 1797204600000
 },
 {
 "k": "npr",
@@ -276,14 +1332,6 @@
 "h": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
 "u": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
 "ts": 1797200934000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "At least 14 dead, more than 1,700 injured in blasts at explosives factory",
-"u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-"ts": 1797200617000
 },
 {
 "k": "sky",
@@ -326,68 +1374,12 @@
 "ts": 1797199307000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Indonesia military helicopter crash kills six soldiers, injures another",
-"u": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-"ts": 1797199235000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
-"u": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
-"ts": 1797199215000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Somalia relaunches its national airline after a 35-year hiatus",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
-"ts": 1797199156000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-"ts": 1797198919000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
 "h": "In 2027, Apple could launch smart glasses and so many iPhones",
 "u": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
 "ts": 1797198665000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Ukraine: Russian strikes hit a hospital in Zaporizhzhia and an industrial site in Chernihiv region",
-"u": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv",
-"ts": 1797197075000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-"u": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-"ts": 1797196079000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "About 40 Indian miners trapped after explosion in coal mine",
-"u": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
-"ts": 1797196038000
 },
 {
 "k": "bbc",
@@ -406,30 +1398,6 @@
 "ts": 1797194803000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "French right-wing presidential candidate draws 15,000 people in first rally",
-"u": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
-"ts": 1797194606000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "A Chance for a U.S.-Israel Reset",
-"u": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-"ts": 1797194012000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
-"ts": 1797193338000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -441,65 +1409,9 @@
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
-"h": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-"u": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-"ts": 1797192977000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Journey drummer Deen Castronovo dies aged 62",
-"u": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-"ts": 1797192642000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-"u": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-"ts": 1797192425000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-"u": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-"ts": 1797192012000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
-"u": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
-"ts": 1797191647000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Are altered allegiances affecting the Ukraine war?",
-"u": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-"ts": 1797191440000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
 "h": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
 "u": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
 "ts": 1797191261000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Egypt releases two of six detained Matsadaash journalists",
-"u": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
-"ts": 1797191127000
 },
 {
 "k": "cbs",
@@ -510,14 +1422,6 @@
 "ts": 1797190995000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-"u": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-"ts": 1797190730000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
@@ -526,36 +1430,12 @@
 "ts": 1797190397000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "dw",
+"o": "DW",
 "t": "politics",
-"h": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
-"u": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
-"ts": 1797190200000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-"u": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-"ts": 1797189738000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-"u": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-"ts": 1797189475000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Silence after the disaster: Looking for clues",
-"u": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
-"ts": 1797189409000
+"h": "Serbian prosecutors probe deadly blast at explosives factory",
+"u": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+"ts": 1797190140000
 },
 {
 "k": "bbc",
@@ -566,148 +1446,12 @@
 "ts": 1797188562000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Up, up and away: house floats over California in recreation of Pixar film",
-"u": "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california",
-"ts": 1797187290000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "A leg-acy: Digging up William the Conqueror",
-"u": "https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror",
-"ts": 1797186553000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-"u": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-"ts": 1797186096000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-"ts": 1797186092000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "Gold Star family wants answers on Iran attack that hit strategic U.S. position",
 "u": "https://www.cbsnews.com/news/gold-star-family-answers-iranian-attack-hit-strategic-us-position-pentagon/",
 "ts": 1797185488000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
-"u": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-"ts": 1797184810000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
-"u": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
-"ts": 1797183731000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Republicans win final two seats in US Congress",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
-"ts": 1797182980000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Serbia begins three days of mourning after deadly blast at explosives factory",
-"u": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-"ts": 1797182115000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\"",
-"u": "https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness",
-"ts": 1797181719000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "David Lisnard slams political violence and calls for \"spirit of independence\"",
-"u": "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence",
-"ts": 1797181669000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "REPLAY: David Lisnard launches presidential campaign",
-"u": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign",
-"ts": 1797181594000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 13th, 2026 – Evening",
-"u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
-"ts": 1797181226000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Hungary: Half-naked Santas brave the cold for charity in Budapest",
-"u": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest",
-"ts": 1797180367000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "TV actor Lee Majors dies aged 87",
-"u": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-"ts": 1797180192000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Eisenkot vows to establish inquiry on Oct. 7 attack security failures",
-"u": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
-"ts": 1797178734000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
-"u": "https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party",
-"ts": 1797178630000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
-"u": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
-"ts": 1797177924000
 },
 {
 "k": "tc",
@@ -721,25 +1465,9 @@
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
-"h": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-"u": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-"ts": 1797177579000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
 "h": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
 "u": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
 "ts": 1797177294000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "French right-wing mayor Lisnard launches presidential campaign",
-"u": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign",
-"ts": 1797177230000
 },
 {
 "k": "cbs",
@@ -774,38 +1502,6 @@
 "ts": 1797173767000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Serbia: Volunteer vets care for dogs rescued after deadly factory blasts",
-"u": "https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts",
-"ts": 1797173672000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-"u": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
-"ts": 1797173294000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
-"u": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
-"ts": 1797173199000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
-"u": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
-"ts": 1797172907000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -830,70 +1526,6 @@
 "ts": 1797169922000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "US: Killing of Chinese chef sparks nationwide protests",
-"u": "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
-"ts": 1797169775000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Israel to probe October 7 failures",
-"u": "https://www.france24.com/en/israel-to-probe-october-7-failures",
-"ts": 1797169575000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "How important is the overseas electorate for French race?",
-"u": "https://www.france24.com/en/how-important-is-the-overseas-electorate-for-french-race",
-"ts": 1797169508000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Serbia: Death toll from factory blast rises to 13",
-"u": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-"ts": 1797169389000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Trump to host G20 in Florida on Monday",
-"u": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
-"ts": 1797169159000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Japan's Royal succession debate",
-"u": "https://www.france24.com/en/japan-s-royal-succession-debate",
-"ts": 1797169102000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Pope Leo announces his first new cardinals, including Paris archbishop",
-"u": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
-"ts": 1797167465000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-"u": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-"ts": 1797166046000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
@@ -908,30 +1540,6 @@
 "h": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
 "u": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
 "ts": 1797165912000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "2024 pagers explosives victims turn to theatre",
-"u": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-"ts": 1797165152000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Me, Svalbard and the World’s Last Seeds",
-"u": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-"ts": 1797164734000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-"u": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-"ts": 1797164651000
 },
 {
 "k": "sky",
@@ -950,108 +1558,12 @@
 "ts": 1797164146000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
-"u": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
-"ts": 1797163803000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
-"u": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
-"ts": 1797163739000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Protest against Israel's new government leads to arrests",
-"u": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-"ts": 1797162747000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Republicans win last two House seats of midterms following Louisiana runoffs",
-"u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-"ts": 1797161620000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-"u": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
-"ts": 1797160534000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-"u": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-"ts": 1797159821000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 13th, 2026 – Midday",
-"u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-midday",
-"ts": 1797159615000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Death Toll Rises to 13 in Serbia Explosions",
-"u": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-"ts": 1797159569000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Indian officials capture elusive tiger after frustrating eight-day search",
-"u": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
-"ts": 1797159314000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Smoke rises from site of Serbia blast as cause remains unclear",
 "u": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
 "ts": 1797158288000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-"u": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-"ts": 1797156064000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
-"u": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-"ts": 1797156060000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
-"u": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-"ts": 1797156000000
 },
 {
 "k": "sky",
@@ -1062,44 +1574,12 @@
 "ts": 1797155100000
 },
 {
-"k": "npr",
-"o": "NPR",
+"k": "dw",
+"o": "DW",
 "t": "politics",
-"h": "New law bans Japanese princess from becoming empress, prompting protests",
-"u": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-"ts": 1797152845000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Trump confident Putin will 'stop' escalating Ukraine war",
-"u": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
-"ts": 1797152664000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-"u": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-"ts": 1797151209000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Rallies for and against Israel's new government sweep Tel Aviv",
-"u": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
-"ts": 1797149277000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
-"u": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-"ts": 1797147269000
+"h": "Eastern Europe can teach Germany to adapt in times of crisis",
+"u": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf",
+"ts": 1797146640000
 },
 {
 "k": "dw",
@@ -1118,14 +1598,6 @@
 "ts": 1797145594000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "A Year After Bondi Massacre, Australia Struggles for Unity",
-"u": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-"ts": 1797145542000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -1134,52 +1606,12 @@
 "ts": 1797144480000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-"u": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-"ts": 1797144205000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 13th, 2026 – Morning",
-"u": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning",
-"ts": 1797141632000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-"u": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-"ts": 1797135201000
-},
-{
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
 "h": "Three days of mourning begin after deadly blast at Serbia explosives factory",
 "u": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
 "ts": 1797134760000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-"u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-"ts": 1797132990000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Escaped tiger recaptured alive in India after a week on loose",
-"u": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-"ts": 1797128754000
 },
 {
 "k": "sky",
@@ -1196,14 +1628,6 @@
 "h": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
 "u": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
 "ts": 1797123540000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-"u": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-"ts": 1797122000000
 },
 {
 "k": "bbc",
@@ -1230,30 +1654,6 @@
 "ts": 1797120147000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Canada and India Reach Sweeping Trade Deal",
-"u": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-"ts": 1797117759000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Massive explosion rips through Serbian sky early Saturday morning",
-"u": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-"ts": 1797117310000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "500 applications and no luck: A top student's battle to find a job in China",
-"u": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-"ts": 1797116395000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
@@ -1278,44 +1678,12 @@
 "ts": 1797106717000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-"u": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-"ts": 1797104491000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-"u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-"ts": 1797104203000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
 "h": "Researchers derailed AI cyberattacks with video games",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
 "ts": 1797102814000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
-"u": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
-"ts": 1797102506000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Belgium's prime minister resigns after failed budget negotiations",
-"u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-"ts": 1797102184000
 },
 {
 "k": "dw",
@@ -1332,246 +1700,6 @@
 "h": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
 "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
 "ts": 1797098400000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-"u": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-"ts": 1797097134000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "OpenAI reportedly sees major revenue slowdown",
-"u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-"ts": 1797096475000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "OpenAI’s new water and power numbers are missing the big picture",
-"u": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-"ts": 1797096297000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 12th, 2026 – Evening",
-"u": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening",
-"ts": 1797094826000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-"u": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-"ts": 1797093324000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Baby delivered alive after Israeli strike kills his parents in Gaza",
-"u": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
-"ts": 1797093255000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Why Indian men and women migrate to different places",
-"u": "https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf",
-"ts": 1797093180000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Residents described scenes ‘straight out of an American movie.’",
-"u": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
-"ts": 1797092184000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
-"u": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
-"ts": 1797091748000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-"u": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-"ts": 1797090395000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-"u": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
-"ts": 1797087454000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
-"u": "https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique",
-"ts": 1797085337000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-"u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-"ts": 1797085298000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Russian car bomb attack kills civilians, military leaders in Ukraine",
-"u": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
-"ts": 1797085020000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
-"u": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
-"ts": 1797084360000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "12/12: CBS Saturday Morning",
-"u": "https://www.cbsnews.com/video/121226-cbs-saturday-morning/",
-"ts": 1797084000000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Ex-Catalan president renews independence call after returning to Spain from exile",
-"u": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-"ts": 1797083791000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-"u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-"ts": 1797079479000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-"u": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-"ts": 1797076221000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-"u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-"ts": 1797075193000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 12th, 2026 – Midday",
-"u": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday",
-"ts": 1797073215000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-"u": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
-"ts": 1797066780000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-"u": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
-"ts": 1797065416000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
-"u": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
-"ts": 1797064285000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
-"u": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
-"ts": 1797063777000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-"u": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-world-4025-rdf",
-"ts": 1797063420000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-"u": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-"ts": 1797063087000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-"u": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-"ts": 1797061328000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-"u": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-"ts": 1797055230000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Harry Potter and the Prisoners of the Christmas Market Queue",
-"u": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-"ts": 1797051668000
 }
 ]
 }
