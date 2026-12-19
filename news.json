@@ -1,10 +1,234 @@
 {
-"updated": 1797641123412,
+"updated": 1797659348857,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+"u": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+"ts": 1797657774000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hegseth casts himself apart from ‘boring’ conservatives",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+"ts": 1797657628000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Ukraine strikes Russian bridge to Crimea, Russia says",
+"u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+"ts": 1797657213000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+"u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+"ts": 1797656926000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+"u": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+"ts": 1797656473000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+"u": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+"ts": 1797656466000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+"u": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+"ts": 1797656428000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Rubio clears way to deport Somali refugees without permanent residence",
+"u": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+"ts": 1797656257000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+"u": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+"ts": 1797656064000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Fiji extends state of disaster as El Niño fuels severe drought",
+"u": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+"ts": 1797655667000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Rubio says Somalis without permanent residence can be deported",
+"u": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+"ts": 1797654578000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hezbollah supporters launch fireworks toward govt headquarters",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+"ts": 1797653175000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+"u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+"ts": 1797651204000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+"u": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+"ts": 1797651120000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "UN to appoint caretaker leader after failing to pick new secretary-general",
+"u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+"ts": 1797650894000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+"u": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+"ts": 1797650747000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Bolivian teachers clash with police at rally against education reforms",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+"ts": 1797650164000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+"u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+"ts": 1797649823000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Secret burial sites found in Mexico amid outcry over missing",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+"ts": 1797649596000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+"u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+"ts": 1797648269000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+"u": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+"ts": 1797645490000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "2026 in Pictures",
+"u": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+"ts": 1797645093000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+"u": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+"ts": 1797645060000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Belgian inmates stage prison break worthy of cinema",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+"ts": 1797644082000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+"u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+"ts": 1797643027000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Death toll from mudslide in Peruvian Andes rises to 21",
+"u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+"ts": 1797642487000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Trump threatens to pull US troops in meeting with South Korean leader",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+"ts": 1797641561000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+"u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+"ts": 1797640997000
+},
 {
 "k": "bbc",
 "o": "BBC News",
@@ -102,6 +326,14 @@
 "ts": 1797637407000
 },
 {
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "12/18: CBS Evening News",
+"u": "https://www.cbsnews.com/video/121826-cbs-evening-news/",
+"ts": 1797636600000
+},
+{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
@@ -132,6 +364,14 @@
 "h": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
 "u": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
 "ts": 1797634919000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "UK PM wants to replace the unelected chamber with an elected Senate",
+"u": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+"ts": 1797634836000
 },
 {
 "k": "alj",
@@ -198,14 +438,6 @@
 "ts": 1797632080000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "2026 in Pictures",
-"u": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-"ts": 1797631444000
-},
-{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
@@ -214,20 +446,20 @@
 "ts": 1797631334000
 },
 {
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "12/18: The Takeout with Major Garrett",
+"u": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+"ts": 1797631200000
+},
+{
 "k": "ars",
 "o": "Ars Technica",
 "t": "ai",
 "h": "Mom sues Google, says Gemini urged teen daughter to run away",
 "u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
 "ts": 1797631171000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Ukraine strikes Russian bridge to Crimea, Russia says",
-"u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-"ts": 1797630315000
 },
 {
 "k": "alj",
@@ -254,14 +486,6 @@
 "ts": 1797629652000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-"u": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-"ts": 1797629375000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -276,14 +500,6 @@
 "h": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
 "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
 "ts": 1797628704000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-"u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-"ts": 1797627211000
 },
 {
 "k": "f24",
@@ -310,22 +526,6 @@
 "ts": 1797626882000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-"u": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-"ts": 1797626865000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-"u": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-"ts": 1797626858000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -342,36 +542,12 @@
 "ts": 1797626453000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "How tricky will it be to scrap the House of Lords?",
-"u": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-"ts": 1797624533000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-"ts": 1797624409000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
 "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
 "ts": 1797624386000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-"u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-"ts": 1797624361000
 },
 {
 "k": "bbc",
@@ -390,36 +566,12 @@
 "ts": 1797623702000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Serbia raises death toll from arms factory explosions to 16 people",
-"u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-"ts": 1797623262000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "The human cost of India’s growing coal industry",
 "u": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
 "ts": 1797622064000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-"u": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-"ts": 1797621805000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-"u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-"ts": 1797621793000
 },
 {
 "k": "nyt",
@@ -454,14 +606,6 @@
 "ts": 1797621223000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-"u": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-"ts": 1797620966000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -470,44 +614,12 @@
 "ts": 1797619906000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-"u": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-"ts": 1797619852000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "German States Vote to Explore a Ban on the Far-Right AfD Party",
 "u": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-"ts": 1797619754000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Protesters rally outside Israeli Embassy in Kathmandu",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-"ts": 1797619603000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-"u": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-"ts": 1797619527000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-"u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-"ts": 1797618198000
+"ts": 1797619755000
 },
 {
 "k": "cbs",
@@ -532,14 +644,6 @@
 "h": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
 "u": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
 "ts": 1797616734000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US farm bill passes Senate, heads to Trump for signature",
-"u": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-"ts": 1797616687000
 },
 {
 "k": "gdn",
@@ -611,7 +715,7 @@
 "t": "politics",
 "h": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
 "u": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-"ts": 1797611656000
+"ts": 1797611657000
 },
 {
 "k": "ars",
@@ -620,22 +724,6 @@
 "h": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
 "u": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
 "ts": 1797611625000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "We have never seen this many cyber-attacks. This is why they're happening",
-"u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-"ts": 1797611148000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-"u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-"ts": 1797611072000
 },
 {
 "k": "nyt",
@@ -798,14 +886,6 @@
 "ts": 1797605455000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "US man who faced nine execution dates told by judge he can walk free from court",
-"u": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-"ts": 1797605034000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
@@ -950,14 +1030,6 @@
 "ts": 1797597026000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-"u": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid",
-"ts": 1797596913000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -1028,14 +1100,6 @@
 "h": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
 "u": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
 "ts": 1797589659000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-"u": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-"ts": 1797588852000
 },
 {
 "k": "eur",
@@ -1254,14 +1318,6 @@
 "ts": 1797570068000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-"u": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-"ts": 1797570003000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -1420,22 +1476,6 @@
 "h": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
 "u": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
 "ts": 1797540749000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-"u": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-"ts": 1797539757000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "How Polluters Have Gone Unpunished Under Trump",
-"u": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
-"ts": 1797538953000
 },
 {
 "k": "tc",
@@ -1748,30 +1788,6 @@
 "h": "Man who plotted to behead King Charles sentenced to 20 years",
 "u": "https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/",
 "ts": 1797491924000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "How Higgsfield built a fast-growing business around AI video",
-"u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-"ts": 1797483204000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
-"u": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
-"ts": 1797474240000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Two catchy songs, one familiar tune and a $10m dispute",
-"u": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-"ts": 1797472267000
 }
 ]
 }
