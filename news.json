@@ -1,10 +1,410 @@
 {
-"updated": 1797811234007,
+"updated": 1797832693306,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+"u": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+"ts": 1797831955000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Judge gets emotional freeing man wrongly jailed for 16 years",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+"ts": 1797831569000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+"u": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+"ts": 1797831097000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+"u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+"ts": 1797830453000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+"u": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+"ts": 1797829285000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+"u": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+"ts": 1797829275000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+"u": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+"ts": 1797829269000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+"u": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+"ts": 1797829266000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+"u": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+"ts": 1797829226000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+"u": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
+"ts": 1797829018000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Thai police launch trafficking probe as 240 foreigners found on islands",
+"u": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+"ts": 1797829017000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+"u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+"ts": 1797828676000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israel suspected in Iranian scientist assassination",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+"ts": 1797828423000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+"u": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+"ts": 1797827869000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+"u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+"ts": 1797827658000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+"u": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+"ts": 1797826070000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iraq, Kurdish authorities reach border deal amid tensions",
+"u": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+"ts": 1797824490000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+"u": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+"ts": 1797823860000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+"u": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+"ts": 1797823556000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+"u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+"ts": 1797823239000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "The giant winter waves of Nazare, Portugal are back",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+"ts": 1797823153000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+"u": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+"ts": 1797822925000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Copper mine in Chile still spilling contaminated water into river",
+"u": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+"ts": 1797822923000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "OpenAI says it paused use of model after it began training ‘daughter’",
+"u": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+"ts": 1797822205000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+"u": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+"ts": 1797821408000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Stanford student charged with rape is back in class - many on campus want to know why",
+"u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+"ts": 1797821327000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+"u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+"ts": 1797821173000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Mick Gatto charged with fraud and weapons offences",
+"u": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+"ts": 1797820687000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Saudi-led coalition releases video of Houthi missile interceptions",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+"ts": 1797819907000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+"u": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+"ts": 1797819032000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "US braces for storm that could bring Christmas travel disruption",
+"u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+"ts": 1797818965000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+"u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+"ts": 1797818929000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+"u": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+"ts": 1797818416000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US Senate passes chip export controls amid Nvidia scandal",
+"u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+"ts": 1797817588000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+"u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+"ts": 1797815997000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+"u": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+"ts": 1797814800000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+"ts": 1797814283000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Cyberattack targets Libya’s government websites, disrupts services",
+"u": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+"ts": 1797813467000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Romania accuses Russia of attacking its ships, shoots down drone",
+"u": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+"ts": 1797813093000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
+"u": "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/",
+"ts": 1797813000000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+"u": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+"ts": 1797812902000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "We're optimistic about the new Spanish government",
+"u": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+"ts": 1797812871000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "US Senate passes export-control bill amid Nvidia concerns",
+"u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+"ts": 1797812382000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+"u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+"ts": 1797811942000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+"u": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+"ts": 1797811826000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+"u": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+"ts": 1797811746000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+"u": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+"ts": 1797811279000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+"ts": 1797811200000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "12/20/2026: Up In Smoke; Singapore; Olivia Rodrigo",
+"u": "https://www.cbsnews.com/video/60minutes-2026-12-20/",
+"ts": 1797811200000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+"u": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+"ts": 1797811080000
+},
 {
 "k": "alj",
 "o": "Al Jazeera",
@@ -38,12 +438,28 @@
 "ts": 1797809535000
 },
 {
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+"u": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+"ts": 1797809480000
+},
+{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
 "h": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
 "u": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
 "ts": 1797809466000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "12/20: CBS Weekend News",
+"u": "https://www.cbsnews.com/video/122026-cbs-weekend-news/",
+"ts": 1797809400000
 },
 {
 "k": "gdn",
@@ -110,6 +526,14 @@
 "ts": 1797801415000
 },
 {
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+"u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+"ts": 1797800774000
+},
+{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
@@ -158,6 +582,14 @@
 "ts": 1797797948000
 },
 {
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "'Dunesday' helps smash US box office record with $465m weekend",
+"u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+"ts": 1797797113000
+},
+{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -182,14 +614,6 @@
 "ts": 1797796668000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-"u": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-"ts": 1797796435000
-},
-{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
@@ -198,36 +622,12 @@
 "ts": 1797795177000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-"u": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-"ts": 1797794672000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
-"u": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-"ts": 1797793772000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
 "u": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
 "ts": 1797793721000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-"u": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-"ts": 1797793648000
 },
 {
 "k": "dw",
@@ -262,36 +662,12 @@
 "ts": 1797792090000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "bbc",
+"o": "BBC News",
 "t": "politics",
-"h": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-"u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-"ts": 1797791864000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-"ts": 1797791129000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Labour peers push back on Burnham plan to scrap House of Lords",
-"u": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-"ts": 1797790438000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Chile suspends Anglo American copper mine after toxic river spill",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-"ts": 1797790195000
+"h": "Storm to cause 'problems with Christmas travel' in the US",
+"u": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+"ts": 1797790830000
 },
 {
 "k": "eur",
@@ -302,28 +678,12 @@
 "ts": 1797789872000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-"u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-"ts": 1797789428000
-},
-{
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
 "h": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
 "u": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
 "ts": 1797789420000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-"u": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-"ts": 1797789317000
 },
 {
 "k": "f24",
@@ -334,36 +694,12 @@
 "ts": 1797789227000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cuba ‘ready for dialogue’, ambassador to UN says",
-"u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-"ts": 1797788767000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Hezbollah Supporters Protest Lebanese Government in Beirut",
 "u": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
 "ts": 1797788726000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-"ts": 1797788357000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
-"u": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
-"ts": 1797787670000
 },
 {
 "k": "tc",
@@ -406,14 +742,6 @@
 "ts": 1797786026000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-"u": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-"ts": 1797785683000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -422,28 +750,12 @@
 "ts": 1797785318000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-"u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-"ts": 1797785188000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
 "u": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
 "ts": 1797784937000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Jordan executes nine convicted of ‘terrorist’ crimes",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-"ts": 1797784787000
 },
 {
 "k": "nyt",
@@ -470,28 +782,12 @@
 "ts": 1797783787000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-"u": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-"ts": 1797783474000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
 "h": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
 "u": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
 "ts": 1797783000000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Fourth baby dies from severe cold in Gaza",
-"u": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-"ts": 1797782529000
 },
 {
 "k": "eur",
@@ -502,44 +798,12 @@
 "ts": 1797782483000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hidden In Plain Sight | True Crime Reports",
-"u": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-"ts": 1797782306000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-"ts": 1797782243000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-"u": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-"ts": 1797782149000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
 "u": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
 "ts": 1797781920000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-"u": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-"ts": 1797781239000
 },
 {
 "k": "f24",
@@ -558,28 +822,12 @@
 "ts": 1797780927000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Vance calls out hecklers as he's booed at conservative conference",
-"u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-"ts": 1797780553000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
 "u": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
 "ts": 1797780495000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-"u": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-"ts": 1797780399000
 },
 {
 "k": "cbs",
@@ -638,22 +886,6 @@
 "ts": 1797775757000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-"u": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-"ts": 1797775210000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
-"u": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
-"ts": 1797775209000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -710,14 +942,6 @@
 "ts": 1797773333000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Maldives says it has documents showing historic claim to Chagos Islands",
-"u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-"ts": 1797772283000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -756,14 +980,6 @@
 "h": "Jordan executes three men over deadly church shooting",
 "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
 "ts": 1797766345000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-"u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-"ts": 1797765262000
 },
 {
 "k": "f24",
@@ -870,44 +1086,12 @@
 "ts": 1797761497000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-"u": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-"ts": 1797761431000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-"u": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
-"ts": 1797760922000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Iran bans sale of GTA 6 over violence and nudity",
-"u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-"ts": 1797759428000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
 "u": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
 "ts": 1797756811000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Romania accuses Russia of attacking its ships, shoots down drone",
-"u": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
-"ts": 1797756151000
 },
 {
 "k": "eur",
@@ -974,14 +1158,6 @@
 "ts": 1797746432000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-"u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-"ts": 1797744403000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -998,36 +1174,12 @@
 "ts": 1797741000000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-"u": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-"ts": 1797736794000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Serbia seeks international help to investigate factory explosion",
-"u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-"ts": 1797732053000
-},
-{
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
 "h": "Dozens of protesters arrested and police injured in Israel clashes",
 "u": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
 "ts": 1797731700000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-"u": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-"ts": 1797729327000
 },
 {
 "k": "nyt",
@@ -1142,14 +1294,6 @@
 "ts": 1797707950000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-"u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-"ts": 1797707558000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
@@ -1188,14 +1332,6 @@
 "h": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
 "u": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
 "ts": 1797704273000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-"u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-"ts": 1797700960000
 },
 {
 "k": "eur",
@@ -1315,7 +1451,7 @@
 "t": "politics",
 "h": "Short Story",
 "u": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-"ts": 1797679390000
+"ts": 1797679391000
 },
 {
 "k": "gdn",
@@ -1366,28 +1502,12 @@
 "ts": 1797667236000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-"u": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-"ts": 1797666370000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
 "h": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
 "u": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
 "ts": 1797665040000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-"u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-"ts": 1797662996000
 },
 {
 "k": "eur",
@@ -1404,70 +1524,6 @@
 "h": "Latest news bulletin | December 19th, 2026 – Morning",
 "u": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning",
 "ts": 1797660032000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-"u": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-"ts": 1797650747000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-"u": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-"ts": 1797645490000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "2026 in Pictures",
-"u": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-"ts": 1797645093000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
-"u": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-"ts": 1797645060000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-"u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-"ts": 1797643027000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-"u": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-"ts": 1797642838000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "Of course AI can’t make GTA VI",
-"u": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-"ts": 1797641116000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-"u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-"ts": 1797639382000
 }
 ]
 }
