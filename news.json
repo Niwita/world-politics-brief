@@ -1,10 +1,146 @@
 {
-"updated": 1797799988479,
+"updated": 1797811234007,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Students narrowly escape university fire in Hama, Syria",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+"ts": 1797810382000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+"u": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+"ts": 1797809964000
+},
+{
+"k": "vrg",
+"o": "The Verge",
+"t": "ai",
+"h": "The year AI got better, and the backlash got worse",
+"u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+"ts": 1797809642000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+"ts": 1797809535000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+"u": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+"ts": 1797809466000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+"u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+"ts": 1797808022000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+"u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+"ts": 1797805738000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+"u": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+"ts": 1797805726000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+"u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+"ts": 1797805155000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "SpaceX postpones Starship launch after leak derails latest test flight",
+"u": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+"ts": 1797804386000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "‘Dune’ director says ‘there’s no AI in the film’",
+"u": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+"ts": 1797803322000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+"u": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+"ts": 1797803044000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "What will the end of the UN mission in Lebanon mean?",
+"u": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+"ts": 1797801415000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "US Senate passes new chip export controls",
+"u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+"ts": 1797800706000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Investigation reveals French students sent to help Israeli army",
+"u": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+"ts": 1797799993000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+"ts": 1797799628000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Local New York governments sue Trump over Lake Ontario name change",
+"u": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+"ts": 1797799202000
+},
 {
 "k": "nyt",
 "o": "The New York Times",
@@ -174,6 +310,14 @@
 "ts": 1797789428000
 },
 {
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+"u": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+"ts": 1797789420000
+},
+{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
@@ -307,7 +451,7 @@
 "t": "politics",
 "h": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
 "u": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-"ts": 1797784474000
+"ts": 1797784475000
 },
 {
 "k": "bbc",
@@ -323,7 +467,7 @@
 "t": "politics",
 "h": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
 "u": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-"ts": 1797783786000
+"ts": 1797783787000
 },
 {
 "k": "alj",
@@ -366,14 +510,6 @@
 "ts": 1797782306000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-"u": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-"ts": 1797782273000
-},
-{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
@@ -398,28 +534,12 @@
 "ts": 1797781920000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-"u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-"ts": 1797781830000
-},
-{
 "k": "alj",
 "o": "Al Jazeera",
 "t": "politics",
 "h": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
 "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
 "ts": 1797781239000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-"u": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-"ts": 1797781092000
 },
 {
 "k": "f24",
@@ -436,14 +556,6 @@
 "h": "France holds teens on terror charges over suspected plot against hard-left",
 "u": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
 "ts": 1797780927000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cuba warns against US invasion: Will Trump topple its communist government?",
-"u": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-"ts": 1797780568000
 },
 {
 "k": "bbc",
@@ -478,44 +590,12 @@
 "ts": 1797779886000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-"u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-"ts": 1797779770000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-"ts": 1797778997000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Explosion near Tehran kills two in suspected assassination",
-"u": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-"ts": 1797778720000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "Tops and flops: Which AI predictions came true in 2026?",
 "u": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
 "ts": 1797778701000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Nine Months of Lies",
-"u": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-"ts": 1797778299000
 },
 {
 "k": "gdn",
@@ -556,14 +636,6 @@
 "h": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
 "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
 "ts": 1797775757000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Fire kills furniture factory workers in India",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-"ts": 1797775464000
 },
 {
 "k": "gdn",
@@ -769,8 +841,8 @@
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
-"h": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
-"u": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+"h": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
+"u": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
 "ts": 1797761880000
 },
 {
@@ -812,14 +884,6 @@
 "h": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
 "u": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
 "ts": 1797760922000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-"u": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
-"ts": 1797760459000
 },
 {
 "k": "bbc",
@@ -971,7 +1035,7 @@
 "t": "politics",
 "h": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
 "u": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-"ts": 1797728861000
+"ts": 1797728862000
 },
 {
 "k": "bbc",
@@ -988,14 +1052,6 @@
 "h": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
 "u": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
 "ts": 1797725814000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "The year AI got better, and the backlash got worse",
-"u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-"ts": 1797725168000
 },
 {
 "k": "bbc",
@@ -1412,78 +1468,6 @@
 "h": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
 "u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
 "ts": 1797639382000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-"u": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-"ts": 1797637917000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-"u": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-"ts": 1797637407000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "12/18: CBS Evening News",
-"u": "https://www.cbsnews.com/video/121826-cbs-evening-news/",
-"ts": 1797636600000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "ChatGPT’s Skydive voice control is now on Windows",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-"ts": 1797635048000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-"u": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-"ts": 1797633453000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-"u": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-"ts": 1797632384000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-"u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-"ts": 1797632383000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "12/18: The Takeout with Major Garrett",
-"u": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
-"ts": 1797631200000
-},
-{
-"k": "ars",
-"o": "Ars Technica",
-"t": "ai",
-"h": "Mom sues Google, says Gemini urged teen daughter to run away",
-"u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-"ts": 1797631171000
 }
 ]
 }
