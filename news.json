@@ -1,10 +1,434 @@
 {
-"updated": 1797994747635,
+"updated": 1798018652893,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+"u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+"ts": 1798017839000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Russia strikes Ukraine ahead of truce",
+"u": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+"ts": 1798017775000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+"ts": 1798017743000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Clint Eastwood dies at 96",
+"u": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+"ts": 1798017506000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
+"u": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
+"ts": 1798017471000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
+"u": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
+"ts": 1798017092000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+"u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+"ts": 1798017090000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "SpaceX recovers both stages of Starship rocket for the first time",
+"u": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time",
+"ts": 1798015714000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+"u": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+"ts": 1798015363000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+"u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+"ts": 1798014801000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+"u": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+"ts": 1798014524000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+"u": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+"ts": 1798013556000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+"u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+"ts": 1798013413000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+"u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+"ts": 1798013066000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+"u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+"ts": 1798013026000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Hollywood monument Clint Eastwood has died",
+"u": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+"ts": 1798012620000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+"ts": 1798012534000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+"ts": 1798012525000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+"u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+"ts": 1798012141000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Druids and visitors greet first post-solstice sunrise at Stonehenge",
+"u": "https://www.euronews.com/video/2026/12/23/druids-and-visitors-greet-first-post-solstice-sunrise-at-stonehenge",
+"ts": 1798011483000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+"u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+"ts": 1798010599000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+"u": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+"ts": 1798009620000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Pakistan launches deadly air raids on Afghanistan",
+"u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+"ts": 1798009553000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US military kills two people in strike on alleged drug boat in Caribbean",
+"u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+"ts": 1798008592000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "A.I. vs. a Killer Disease",
+"u": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+"ts": 1798008263000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Mexican fisherman says SpaceX is hurting his catch",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+"ts": 1798008184000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+"u": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+"ts": 1798008149000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+"u": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+"ts": 1798006892000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+"u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+"ts": 1798006708000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+"u": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+"ts": 1798006689000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+"u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+"ts": 1798006528000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why ancient Greece and Rome still matter to the European far right",
+"u": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+"ts": 1798006487000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+"u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+"ts": 1798006274000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+"u": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+"ts": 1798006032000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+"u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+"ts": 1798005720000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 23rd, 2026 – Morning",
+"u": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning",
+"ts": 1798005632000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+"u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+"ts": 1798005625000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+"u": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+"ts": 1798002898000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+"u": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+"ts": 1798002779000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "The Japanese Women on a Patriotic Mission to Have More Babies",
+"u": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+"ts": 1798002067000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+"u": "https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html",
+"ts": 1798002021000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US says all Somali refugees must leave by February 15 or face deportation",
+"u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+"ts": 1798001658000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+"u": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+"ts": 1798000953000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "UK man filmed threatening to ‘go to mosque and kill’",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+"ts": 1798000698000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Clint Eastwood dead at 96",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+"ts": 1798000454000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+"u": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+"ts": 1798000440000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+"u": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+"ts": 1798000020000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Plane’s dicey landing in Las Vegas",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+"ts": 1797995449000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+"u": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+"ts": 1797994982000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+"u": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+"ts": 1797994549000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+"u": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+"ts": 1797994523000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+"u": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+"ts": 1797994206000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Clint Eastwood, a compassionate conservative who ditched Trump",
+"u": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+"ts": 1797993694000
+},
 {
 "k": "nyt",
 "o": "The New York Times",
@@ -20,14 +444,6 @@
 "h": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
 "u": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
 "ts": 1797992544000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-"u": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-"ts": 1797991964000
 },
 {
 "k": "f24",
@@ -60,6 +476,14 @@
 "h": "Eisenkot thanks ‘best friend of Israel’ Trump",
 "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
 "ts": 1797988845000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+"u": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+"ts": 1797988737000
 },
 {
 "k": "cbs",
@@ -105,17 +529,9 @@
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+"h": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
 "u": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
 "ts": 1797987178000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "SpaceX completes historic double-catch of orbital rocket",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-"ts": 1797986846000
 },
 {
 "k": "gdn",
@@ -129,9 +545,17 @@
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+"h": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
 "u": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
 "ts": 1797986380000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+"u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+"ts": 1797986186000
 },
 {
 "k": "cbs",
@@ -142,28 +566,20 @@
 "ts": 1797985649000
 },
 {
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Somalia's national airline is back, but for how long can it stay airborne?",
+"u": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+"ts": 1797985436000
+},
+{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "U.S. deportees sent to war-torn African country they're not from",
 "u": "https://www.cbsnews.com/video/us-deportees-sent-war-torn-african-country-not-from/",
 "ts": 1797985304000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-"u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-"ts": 1797985105000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-"u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-"ts": 1797984000000
 },
 {
 "k": "cbs",
@@ -185,7 +601,7 @@
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
-"h": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+"h": "US warns hostilities with Iran may 'escalate rapidly' as Iranian attacks and Hormuz clashes intensify",
 "u": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
 "ts": 1797981700000
 },
@@ -198,44 +614,20 @@
 "ts": 1797981692000
 },
 {
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Inside Trump's $25m deal to buy American Red Cross building",
+"u": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+"ts": 1797981430000
+},
+{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
 "u": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
 "ts": 1797980415000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-"ts": 1797980117000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-"u": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-"ts": 1797979979000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-"u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-"ts": 1797978991000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Crane falls onto six-storey apartment building in Istanbul",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-"ts": 1797977826000
 },
 {
 "k": "bbc",
@@ -246,22 +638,6 @@
 "ts": 1797977823000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Mexico’s president condemns death of another Mexican in US ICE custody",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-"ts": 1797977619000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "More than 70 quarantined in Swiss border city after measles outbreak",
-"u": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-"ts": 1797977172000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -270,60 +646,12 @@
 "ts": 1797975924000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-"u": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-"ts": 1797975225000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-"u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-"ts": 1797975123000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Father tries to build a life in Spain after Israel killed his wife and son",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-"ts": 1797975112000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Are Hezbollah protests an existential fight?",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-"ts": 1797974779000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Blackouts and high prices dim Christmas in Cuba",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-"ts": 1797974506000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
-"h": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+"h": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
 "u": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
 "ts": 1797974470000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-"ts": 1797974342000
 },
 {
 "k": "tc",
@@ -332,14 +660,6 @@
 "h": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "u": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
 "ts": 1797974010000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-"u": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-"ts": 1797973770000
 },
 {
 "k": "nyt",
@@ -358,36 +678,12 @@
 "ts": 1797973205000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-"u": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-"ts": 1797973043000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Trump picks energy official Jarrod Agen as new White House comms director",
-"u": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-"ts": 1797973030000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
 "h": "AI agents are asking questions about their consciousness",
 "u": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
 "ts": 1797972231000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "A.I. vs. a Killer Disease",
-"u": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-"ts": 1797972101000
 },
 {
 "k": "nyt",
@@ -409,25 +705,9 @@
 "k": "dw",
 "o": "DW",
 "t": "politics",
-"h": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-"u": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-"ts": 1797971880000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
 "h": "Christmas comes early for Spain's El Gordo lottery winners",
 "u": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
 "ts": 1797971640000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-"ts": 1797971272000
 },
 {
 "k": "f24",
@@ -462,36 +742,12 @@
 "ts": 1797969843000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
-"u": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-"ts": 1797969687000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-"u": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-"ts": 1797969471000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
 "h": "Mathematicians challenge OpenAI to show its receipts",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
 "ts": 1797969264000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Can the war in Sudan widen into a regional conflict?",
-"u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-"ts": 1797968430000
 },
 {
 "k": "nyt",
@@ -588,14 +844,6 @@
 "h": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
 "u": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
 "ts": 1797962356000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Six members of Maradona's medical team guilty of contributing to his death",
-"u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-"ts": 1797962286000
 },
 {
 "k": "f24",
@@ -854,28 +1102,12 @@
 "ts": 1797950340000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "China and EU criticise US move to restrict AI chip exports",
-"u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-"ts": 1797950308000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "What to Know About the Mysterious New MERS Cases in China",
 "u": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
 "ts": 1797949734000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-"u": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-"ts": 1797949320000
 },
 {
 "k": "gdn",
@@ -934,14 +1166,6 @@
 "ts": 1797946398000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-"u": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-"ts": 1797946045000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -956,14 +1180,6 @@
 "h": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
 "u": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
 "ts": 1797945590000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "US pacific northwest hit by snowstorm",
-"u": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
-"ts": 1797945492000
 },
 {
 "k": "npr",
@@ -1006,30 +1222,6 @@
 "ts": 1797944562000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Increasing data breaches in France",
-"u": "https://www.france24.com/en/increasing-data-breaches-in-france",
-"ts": 1797944540000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-"u": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-"ts": 1797944464000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Egyptologists uncover site linked to Ramses II's son",
-"u": "https://www.france24.com/en/egyptologists-uncover-site-linked-to-ramses-ii-s-son",
-"ts": 1797944435000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -1052,14 +1244,6 @@
 "h": "Iran blames US for deadly drone strike in Iraq",
 "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
 "ts": 1797943633000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Hydropower project threatens one of India's richest biodiversity hotspots",
-"u": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-"ts": 1797942325000
 },
 {
 "k": "npr",
@@ -1086,36 +1270,12 @@
 "ts": 1797940602000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
-"u": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months",
-"ts": 1797939454000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Sculptors build giant 'Lost Tomb' snow world on China's Changbai Mountain",
 "u": "https://www.euronews.com/video/2026/12/22/sculptors-build-giant-lost-tomb-snow-world-on-chinas-changbai-mountain",
 "ts": 1797939041000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Ecuador: Town buried in mud after flash flood",
-"u": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
-"ts": 1797938950000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "The world's weirdest race: Run until only one remains",
-"u": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-"ts": 1797938890000
 },
 {
 "k": "cbs",
@@ -1241,7 +1401,7 @@
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
-"h": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
+"h": "Australian PM Albanese warns cyberattacks 'are increasing in speed and sophistication'",
 "u": "https://www.euronews.com/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
 "ts": 1797930080000
 },
@@ -1270,14 +1430,6 @@
 "ts": 1797927256000
 },
 {
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
-"u": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
-"ts": 1797927180000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -1294,60 +1446,12 @@
 "ts": 1797925461000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Footballers hit the ground as bees invade pitch in Benin",
-"u": "https://www.euronews.com/video/2026/12/22/footballers-hit-the-ground-as-bees-invade-pitch-in-benin",
-"ts": 1797925062000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Inside the fight to stop Ebola spreading in DR Congo",
 "u": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
 "ts": 1797924932000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Making a difference: Saudi Princess Lamia on turning philanthropy into real-world impact",
-"u": "https://www.euronews.com/2026/12/22/making-a-difference-saudi-princess-lamia-on-turning-philanthropy-into-real-world-impact",
-"ts": 1797923338000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
-"u": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-"ts": 1797922470000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Petros the pelican keeps Mykonos tradition alive amid tourist crowds",
-"u": "https://www.euronews.com/video/2026/12/22/petros-the-pelican-keeps-mykonos-tradition-alive-amid-tourist-crowds",
-"ts": 1797921986000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 22nd, 2026 – Morning",
-"u": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning",
-"ts": 1797919232000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-"u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-"ts": 1797919217000
 },
 {
 "k": "gdn",
@@ -1414,14 +1518,6 @@
 "ts": 1797900061000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-"u": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-"ts": 1797899643000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -1438,28 +1534,12 @@
 "ts": 1797894326000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-"u": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-"ts": 1797893463000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "SpaceX successfully catches booster after Starship rocket launch",
 "u": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
 "ts": 1797891211000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-"u": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-"ts": 1797890850000
 },
 {
 "k": "tc",
@@ -1492,14 +1572,6 @@
 "h": "When AI can outthink us, what still makes humans special?",
 "u": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
 "ts": 1797887283000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
-"u": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
-"ts": 1797886549000
 },
 {
 "k": "vrg",
@@ -1540,14 +1612,6 @@
 "h": "Why biologists sense an AI reckoning ahead",
 "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
 "ts": 1797881201000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-"u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-"ts": 1797878149000
 },
 {
 "k": "tc",
@@ -1726,14 +1790,6 @@
 "ts": 1797859822000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-"u": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-"ts": 1797856285000
-},
-{
 "k": "ars",
 "o": "Ars Technica",
 "t": "ai",
@@ -1756,46 +1812,6 @@
 "h": "3 people survive U.S. strike on boat in Eastern Pacific",
 "u": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
 "ts": 1797846682000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Storm Diane batters Spain with 20-metre waves",
-"u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-"ts": 1797845297000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-"u": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-"ts": 1797834280000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "China confirms first Mers virus cases since 2015, including one death",
-"u": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-"ts": 1797832736000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-"u": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-"ts": 1797829266000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-"u": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-"ts": 1797823860000
 }
 ]
 }
