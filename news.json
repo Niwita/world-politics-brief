@@ -1,17 +1,281 @@
 {
-"updated": 1798214673109,
+"updated": 1798233878323,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "US storms leave thousands without power and travel disrupted on Christmas Day",
+"u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+"ts": 1798233305000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+"u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+"ts": 1798233274000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "UK homeless remain on streets despite PM’s festive pledge",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+"ts": 1798232170000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+"ts": 1798231912000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+"ts": 1798229918000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+"u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+"ts": 1798229572000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "New York governor extends moratorium on datacenters until end of 2027",
+"u": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+"ts": 1798229556000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Stampede at Christmas charity event in Nigeria kills at least 19",
+"u": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+"ts": 1798228268000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Pakistan shuts Al Jazeera bureau in Islamabad",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+"ts": 1798227943000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
+"u": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
+"ts": 1798227387000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+"u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+"ts": 1798226798000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "King Charles Warns of A.I. Dangers in Christmas Address",
+"u": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+"ts": 1798226768000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+"u": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+"ts": 1798226156000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israeli strikes leave widespread destruction across Gaza",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+"ts": 1798226144000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+"u": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+"ts": 1798225963000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+"u": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+"ts": 1798224339000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+"ts": 1798224331000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Saudi pop music is thriving — but for the right reasons?",
+"u": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
+"ts": 1798223400000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "Falling birth rates: Russia's controversial anti-abortion drive",
+"u": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf",
+"ts": 1798223280000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+"u": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+"ts": 1798222988000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "How is Iran exporting oil despite the US naval blockade?",
+"u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+"ts": 1798222700000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+"u": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+"ts": 1798221982000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Stampede at Nigeria Christmas charity event kills 19",
+"u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+"ts": 1798221432000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+"u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+"ts": 1798221118000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+"u": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+"ts": 1798220836000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+"u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+"ts": 1798219114000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 25th, 2026 – Evening",
+"u": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
+"ts": 1798218026000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+"u": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+"ts": 1798217393000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Ex-PM Hasina plans to enter Bangladesh",
+"u": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+"ts": 1798216979000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "King Charles says tech must not eclipse humanity, compassion",
+"u": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+"ts": 1798216849000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Japan approves a record €77.3 billion defence budget",
+"u": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+"ts": 1798216191000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+"u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+"ts": 1798214967000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+"u": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+"ts": 1798214940000
+},
+{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
 "u": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-"ts": 1798213805000
+"ts": 1798213806000
 },
 {
 "k": "gdn",
@@ -52,14 +316,6 @@
 "h": "Photos: Christmas Celebrations Around the World",
 "u": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
 "ts": 1798211399000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-"u": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-"ts": 1798211013000
 },
 {
 "k": "alj",
@@ -214,14 +470,6 @@
 "ts": 1798205552000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-"u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-"ts": 1798205186000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -260,14 +508,6 @@
 "h": "London’s Biggest Christmas Tradition Is Turning Everything Off",
 "u": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
 "ts": 1798204378000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-"u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-"ts": 1798203828000
 },
 {
 "k": "gdn",
@@ -350,14 +590,6 @@
 "ts": 1798199919000
 },
 {
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
-"u": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-"ts": 1798198860000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -380,14 +612,6 @@
 "h": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
 "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
 "ts": 1798198377000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-"u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-"ts": 1798197451000
 },
 {
 "k": "eur",
@@ -422,14 +646,6 @@
 "ts": 1798195860000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-"u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-"ts": 1798195721000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -438,28 +654,12 @@
 "ts": 1798195081000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-"u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-"ts": 1798195044000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
 "u": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
 "ts": 1798193380000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-"u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-"ts": 1798193052000
 },
 {
 "k": "nyt",
@@ -494,14 +694,6 @@
 "ts": 1798192742000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israel finds its military most likely killed captive soldier in Gaza",
-"u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-"ts": 1798192446000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
@@ -526,36 +718,12 @@
 "ts": 1798191474000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "The language of Jesus, on the lips of Syria’s children",
-"u": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-"ts": 1798190922000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
 "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
 "ts": 1798189399000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Syrians celebrate Christmas amid instability",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-"ts": 1798189252000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-"u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-"ts": 1798188891000
 },
 {
 "k": "gdn",
@@ -566,44 +734,12 @@
 "ts": 1798188657000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Pope Leo XIV calls for peace around the world at Christmas mass",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-"ts": 1798188561000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "A Christmas of grief for Venezuela families six months after earthquake",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-"ts": 1798188384000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
 "u": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
 "ts": 1798186954000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "In Argentina and beyond, IMF surcharges are undermining democracy",
-"u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-"ts": 1798186501000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Christmas is becoming a luxury for too many Africans",
-"u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-"ts": 1798185978000
 },
 {
 "k": "eur",
@@ -620,14 +756,6 @@
 "h": "Could an exit tax end Italy’s position as a haven for the super-rich?",
 "u": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
 "ts": 1798185647000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Japan boosts five-year spending on US troops to record $10.25bn",
-"u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-"ts": 1798184878000
 },
 {
 "k": "eur",
@@ -649,7 +777,7 @@
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+"h": "Live: Christmas truce between Russia, Ukraine ends as Finland reports second airspace incursion",
 "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
 "ts": 1798179502000
 },
@@ -801,6 +929,14 @@
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
+"h": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+"u": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+"ts": 1798156973000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
 "h": "Australian mainland set for first white Christmas in 20 years",
 "u": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
 "ts": 1798155925000
@@ -900,14 +1036,6 @@
 "h": "In Nazareth, Christmas and a new Israeli government bring some hope",
 "u": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
 "ts": 1798146231000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-"u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-"ts": 1798145762000
 },
 {
 "k": "bbc",
@@ -1022,22 +1150,6 @@
 "ts": 1798132334000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-"u": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-"ts": 1798131818000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Ukraine: Is there any chance of an extension to the ceasefire?",
-"u": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-"ts": 1798131671000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -1092,22 +1204,6 @@
 "h": "Why tech made us feel insane this year",
 "u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
 "ts": 1798128088000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-"u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-"ts": 1798127674000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "How to navigate hot-button debates during the Christmas holidays",
-"u": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-"ts": 1798127617000
 },
 {
 "k": "nyt",
@@ -1169,7 +1265,7 @@
 "k": "npr",
 "o": "NPR",
 "t": "politics",
-"h": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+"h": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
 "u": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
 "ts": 1798123234000
 },
@@ -1180,14 +1276,6 @@
 "h": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
 "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
 "ts": 1798123164000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "US and China agree to extend trade truce by six months",
-"u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-"ts": 1798122311000
 },
 {
 "k": "bbc",
@@ -1254,14 +1342,6 @@
 "ts": 1798116420000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-"u": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-"ts": 1798115723000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -1308,22 +1388,6 @@
 "h": "OpenAI resumes testing model that wrote poetry and held a wedding",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
 "ts": 1798109437000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "South Africa: Families left homeless in Cape Town ahead of Christmas",
-"u": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas",
-"ts": 1798108231000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Peru: Rescuers search for 60 missing after landslide kills 61",
-"u": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-"ts": 1798107234000
 },
 {
 "k": "nyt",
@@ -1382,14 +1446,6 @@
 "ts": 1798105560000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
-"u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
-"ts": 1798104487000
-},
-{
 "k": "sky",
 "o": "Sky News",
 "t": "politics",
@@ -1406,36 +1462,12 @@
 "ts": 1798096680000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "10 Historic Days",
-"u": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
-"ts": 1798094524000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
 "u": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
 "ts": 1798085838000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Singapore bus driver shot dead by police after dramatic expressway chase",
-"u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-"ts": 1798085199000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-"u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-"ts": 1798082417000
 },
 {
 "k": "gdn",
@@ -1460,14 +1492,6 @@
 "h": "Russian missiles slam Ukraine before Christmas ceasefire",
 "u": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
 "ts": 1798075264000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
-"u": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
-"ts": 1798075188000
 },
 {
 "k": "cbs",
@@ -1540,110 +1564,6 @@
 "h": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
 "u": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
 "ts": 1798063740000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-"u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-"ts": 1798059341000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-"u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-"ts": 1798055703000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "Inside Anthropic, AI agents run the show and humans try to catch up",
-"u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-"ts": 1798051870000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Six people arrested in Panama over deaths of two American women",
-"u": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-"ts": 1798051247000
-},
-{
-"k": "ars",
-"o": "Ars Technica",
-"t": "ai",
-"h": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-"u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-"ts": 1798050632000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-"u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-"ts": 1798049530000
-},
-{
-"k": "ars",
-"o": "Ars Technica",
-"t": "ai",
-"h": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-"u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-"ts": 1798046523000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "China reportedly considering rare earth export ban after US curbs on AI chips",
-"u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-"ts": 1798046093000
-},
-{
-"k": "mit",
-"o": "MIT Technology Review",
-"t": "ai",
-"h": "See the data behind our investigation of deaths at the border",
-"u": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-"ts": 1798045200000
-},
-{
-"k": "mit",
-"o": "MIT Technology Review",
-"t": "ai",
-"h": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-"u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-"ts": 1798045200000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-"u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-"ts": 1798044209000
-},
-{
-"k": "vrg",
-"o": "The Verge",
-"t": "ai",
-"h": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-"u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-"ts": 1798043041000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-"u": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-"ts": 1798042348000
 }
 ]
 }
