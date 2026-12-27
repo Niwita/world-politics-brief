@@ -1,17 +1,137 @@
 {
-"updated": 1798325677084,
+"updated": 1798337131435,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Clashes erupt at anti-government protests in Israel",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+"ts": 1798335424000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+"u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+"ts": 1798332013000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Hezbollah's top military commander targeted in air strike, Israel says",
+"u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+"ts": 1798331921000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Arab bus driver attacked by group of yeshiva Jews",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+"ts": 1798330337000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+"u": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+"ts": 1798329783000
+},
+{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
 "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-"ts": 1798324923000
+"ts": 1798329766000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Dominican Republic seizes Cuba-bound fuel shipment",
+"u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+"ts": 1798329602000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+"ts": 1798329600000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+"u": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+"ts": 1798329183000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+"u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+"ts": 1798327567000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+"u": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+"ts": 1798327544000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+"u": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+"ts": 1798327440000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+"u": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+"ts": 1798326403000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Korean food is having a global moment - but is struggling at home",
+"u": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+"ts": 1798326352000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "How Europe’s security organisation narrowly avoided a breakdown",
+"u": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+"ts": 1798326352000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Beirut suspends all flights as protests block roads again after Christmas pause",
+"u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+"ts": 1798326193000
 },
 {
 "k": "cbs",
@@ -68,14 +188,6 @@
 "h": "Halal butchery in France faces online Islamophobic attacks",
 "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
 "ts": 1798321493000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Hezbollah's top military commander targeted in air strike, Israel says",
-"u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-"ts": 1798321090000
 },
 {
 "k": "alj",
@@ -236,14 +348,6 @@
 "h": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
 "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
 "ts": 1798310652000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-"u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-"ts": 1798309667000
 },
 {
 "k": "tc",
@@ -510,28 +614,12 @@
 "ts": 1798299780000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hezbollah supporters block Beirut airport road as protests resume",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-"ts": 1798299721000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
 "u": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
 "ts": 1798299200000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Ukrainian war widow joins border guards after husband’s death",
-"u": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-"ts": 1798298860000
 },
 {
 "k": "bbc",
@@ -542,36 +630,12 @@
 "ts": 1798298398000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-"ts": 1798298018000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "US storm continues to disrupt holiday travel",
 "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
 "ts": 1798297928000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-"ts": 1798297529000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-"ts": 1798297460000
 },
 {
 "k": "gdn",
@@ -588,14 +652,6 @@
 "h": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
 "u": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
 "ts": 1798295963000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-"ts": 1798295437000
 },
 {
 "k": "nyt",
@@ -646,14 +702,6 @@
 "ts": 1798292726000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-"ts": 1798292542000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -668,14 +716,6 @@
 "h": "What to Know About the Anti-Government Protests in Israel",
 "u": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
 "ts": 1798291974000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-"u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-"ts": 1798290839000
 },
 {
 "k": "eur",
@@ -1438,14 +1478,6 @@
 "ts": 1798178432000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-"u": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-"ts": 1798176253000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -1484,54 +1516,6 @@
 "h": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
 "u": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
 "ts": 1798174843000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Cuban ambassador on talks with U.S., potential military action",
-"u": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
-"ts": 1798160357000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-"u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-"ts": 1798158148000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "The Nairobi roundabout home to 50 churches",
-"u": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-"ts": 1798157353000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "DR Congo floods kill at least 115 in Kinshasa",
-"u": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-"ts": 1798154066000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
-"u": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
-"ts": 1798153140000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Where's Santa? Trump answers kids' calls to Norad tracker",
-"u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-"ts": 1798152949000
 }
 ]
 }
