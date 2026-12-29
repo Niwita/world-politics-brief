@@ -1,25 +1,593 @@
 {
-"updated": 1798480742913,
+"updated": 1798507863900,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
-"k": "cbs",
-"o": "CBS News",
+"k": "nyt",
+"o": "The New York Times",
 "t": "politics",
-"h": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-"u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-"ts": 1798480407000
+"h": "What Is the Guantánamo Bay Base in Cuba?",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+"ts": 1798507275000
 },
 {
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
-"h": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+"h": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
 "u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-"ts": 1798480311000
+"ts": 1798506649000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+"u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+"ts": 1798505820000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+"u": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+"ts": 1798505773000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+"u": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+"ts": 1798505260000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+"u": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+"ts": 1798505096000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+"u": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+"ts": 1798504954000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+"u": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+"ts": 1798504840000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Sudan clashes with Ethiopia over RSF cross border attacks",
+"u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+"ts": 1798504729000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.S. launches strikes against Cuba, Trump announces",
+"u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+"ts": 1798504043000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Photos show scenes in Havana after U.S. strikes on Cuba",
+"u": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+"ts": 1798503985000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+"u": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+"ts": 1798503911000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Timeline leading to U.S. strikes on Cuba",
+"u": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/",
+"ts": 1798503882000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "History of U.S.-Cuba relations driven by fear of foreign influence",
+"u": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+"ts": 1798503865000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+"u": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+"ts": 1798503637000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Trump blames Cuba for funding Black Lives Matter protests",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+"ts": 1798503486000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Morocco’s Israel ties face public opposition over Gaza war",
+"u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+"ts": 1798503074000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why did the US attack Cuba?",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+"ts": 1798502968000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "How Canada is turning its cultural hits into a soft power play",
+"u": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+"ts": 1798502920000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+"u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+"ts": 1798502550000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+"ts": 1798502400000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Amid U.S. Strikes, Cuba Has No Good Choices",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+"ts": 1798501517000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "British couple imprisoned in Iran plead for international help",
+"u": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+"ts": 1798500853000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+"ts": 1798500800000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+"u": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+"ts": 1798499669000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+"u": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+"ts": 1798499567000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+"u": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+"ts": 1798498868000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+"ts": 1798498802000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+"u": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+"ts": 1798498207000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+"u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+"ts": 1798497870000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+"ts": 1798497775000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+"u": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+"ts": 1798497594000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+"u": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+"ts": 1798497413000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why did Trump strike Cuba now?",
+"u": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+"ts": 1798497265000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "AI’s gift to workers in 2027 could be more security holes to patch",
+"u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"ts": 1798497028000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+"ts": 1798497018000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+"u": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+"ts": 1798496685000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+"ts": 1798496662000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+"u": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+"ts": 1798496101000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+"u": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+"ts": 1798495792000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+"ts": 1798495172000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Cuba vows defiance after U.S. military strikes",
+"u": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+"ts": 1798495147000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+"u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+"ts": 1798495024000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "What Trump Wants in Cuba",
+"u": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+"ts": 1798495000000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "World reacts to US strikes on Cuba",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+"ts": 1798494877000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+"u": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
+"ts": 1798493262000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "Can a word-guessing game keep AI under control?",
+"u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+"ts": 1798493220000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+"u": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+"ts": 1798492795000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Unclear What Comes Next For Cuba’s Leaders",
+"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+"ts": 1798491761000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+"u": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+"ts": 1798490521000
+},
+{
+"k": "tc",
+"o": "TechCrunch",
+"t": "ai",
+"h": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+"u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+"ts": 1798489981000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+"u": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+"ts": 1798489761000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Why has the US struck Cuba and what do we know so far?",
+"u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+"ts": 1798489705000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+"u": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+"ts": 1798489694000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+"u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+"ts": 1798489680000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Yemeni army commander leading troops against Houthis killed in Taiz",
+"u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+"ts": 1798489438000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Kashmir hit by heaviest snowfall in a decade, disrupting travel",
+"u": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel",
+"ts": 1798488470000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+"u": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+"ts": 1798488163000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Experts say US strike on Cuba violates domestic and international law",
+"u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+"ts": 1798488131000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+"ts": 1798487862000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+"u": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+"ts": 1798487409000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "11-storey building collapses onto busy Istanbul highway",
+"u": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+"ts": 1798487088000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+"u": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+"ts": 1798486449000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+"u": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+"ts": 1798486229000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
+"u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
+"ts": 1798485711000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Thousands rally in Europe against US strikes on Cuba",
+"u": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+"ts": 1798485580000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+"u": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+"ts": 1798485034000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+"u": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+"ts": 1798484328000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+"u": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+"ts": 1798483267000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+"ts": 1798483256000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Putin admits Russian missile crossed into Finland",
+"u": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+"ts": 1798483140000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Damage and destruction at Cuban site after US strikes",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+"ts": 1798482001000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+"u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+"ts": 1798481748000
 },
 {
 "k": "nyt",
@@ -27,23 +595,15 @@
 "t": "politics",
 "h": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
 "u": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-"ts": 1798480284000
+"ts": 1798481466000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
+"k": "alj",
+"o": "Al Jazeera",
 "t": "politics",
-"h": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-"u": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-"ts": 1798479638000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-"ts": 1798479518000
+"h": "Trump: Cuba was ‘a direct threat to our homeland’",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+"ts": 1798480375000
 },
 {
 "k": "dw",
@@ -54,20 +614,12 @@
 "ts": 1798479480000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
+"k": "alj",
+"o": "Al Jazeera",
 "t": "politics",
-"h": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
-"ts": 1798478877000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "What to Know About the U.S. Military Strikes on Cuba",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-"ts": 1798478354000
+"h": "Building in Istanbul collapses onto highway during demolition",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+"ts": 1798479438000
 },
 {
 "k": "gdn",
@@ -76,6 +628,14 @@
 "h": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
 "u": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
 "ts": 1798478206000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Trump gives shifting justifications for Cuba strikes",
+"u": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+"ts": 1798478140000
 },
 {
 "k": "alj",
@@ -110,78 +670,6 @@
 "ts": 1798477200000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-"u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-"ts": 1798477129000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Why has the US attacked Cuba, and what might happen next?",
-"u": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-"ts": 1798477125000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-"u": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-"ts": 1798476827000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "A happy memory turned into an obituary: The wedding photos of Gaza",
-"u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-"ts": 1798476792000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-"u": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-"ts": 1798476729000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Photos show scenes in Havana after U.S. strikes on Cuba",
-"u": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-"ts": 1798476480000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cuba is forced to fight on two fronts",
-"u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
-"ts": 1798476479000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-"u": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-"ts": 1798476365000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-"ts": 1798476353000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -214,44 +702,12 @@
 "ts": 1798476085000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US Congress reacts to Trump’s military attack on Cuba",
-"u": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-"ts": 1798475977000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "Cuba: Trump issues stark warning after US airstrikes",
 "u": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
 "ts": 1798475917000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-"ts": 1798475814000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Why has the US struck Cuba and what do we know so far?",
-"u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-"ts": 1798475762000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US markets dip amid geopolitical tensions and Cuba military strike",
-"u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-"ts": 1798475706000
 },
 {
 "k": "vrg",
@@ -270,14 +726,6 @@
 "ts": 1798475580000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Witness in Havana Recounts Moment U.S. Attacked",
-"u": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-"ts": 1798475539000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -294,38 +742,6 @@
 "ts": 1798475244000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-"u": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-"ts": 1798474591000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-"ts": 1798474077000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Did Cuba’s missiles, drones really pose a threat to the US?",
-"u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-"ts": 1798474016000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-"ts": 1798473846000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -334,44 +750,12 @@
 "ts": 1798473692000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-"u": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-"ts": 1798473523000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
 "u": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
 "ts": 1798473474000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
-"u": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-"ts": 1798473242000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-"u": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-"ts": 1798472991000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-"u": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-"ts": 1798472064000
 },
 {
 "k": "f24",
@@ -396,14 +780,6 @@
 "h": "Japan executes mass killer who murdered 19 disabled people",
 "u": "https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/",
 "ts": 1798471380000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US launches strike on Cuba: What we know",
-"u": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-"ts": 1798471377000
 },
 {
 "k": "f24",
@@ -438,14 +814,6 @@
 "ts": 1798470790000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-"ts": 1798470718000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -460,14 +828,6 @@
 "h": "Serbia election: Who is Radomir Saicic, the declared winner?",
 "u": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
 "ts": 1798470364000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Indian students detained during protest against US strike on Cuba",
-"u": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-"ts": 1798470283000
 },
 {
 "k": "f24",
@@ -502,14 +862,6 @@
 "ts": 1798469816000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-"ts": 1798469728000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -534,30 +886,6 @@
 "ts": 1798469235000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cubans in Miami celebrate US strikes on Cuba",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-"ts": 1798469139000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-"u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-"ts": 1798468810000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-"ts": 1798468806000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -566,44 +894,12 @@
 "ts": 1798468751000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Can Sudan’s war finally end in 2027?",
-"u": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-"ts": 1798468658000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-"u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-"ts": 1798468405000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
 "h": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
 "u": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
 "ts": 1798468065000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-"u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-"ts": 1798467955000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Sikh temple shooting in California leaves multiple injured",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-"ts": 1798467578000
 },
 {
 "k": "bbc",
@@ -622,28 +918,20 @@
 "ts": 1798467248000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-"ts": 1798467085000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-"u": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-"ts": 1798466801000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "How King Charles helped one of Hollywood's favorites become an actor",
 "u": "https://www.cbsnews.com/video/how-king-charles-helped-one-of-hollywoods-favorites-become-an-actor/",
 "ts": 1798466723000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+"u": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+"ts": 1798466421000
 },
 {
 "k": "f24",
@@ -670,22 +958,6 @@
 "ts": 1798464998000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-"u": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
-"ts": 1798464790000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "US strikes Cuba, warns against retaliation",
-"u": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-"ts": 1798464787000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -700,30 +972,6 @@
 "h": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
 "u": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
 "ts": 1798463567000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
-"u": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
-"ts": 1798463567000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "China warns of countermeasures over proposed US AI chip restrictions",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-"ts": 1798463495000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
-"u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-"ts": 1798463038000
 },
 {
 "k": "gdn",
@@ -750,28 +998,12 @@
 "ts": 1798462820000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-"u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-"ts": 1798460948000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
 "h": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
 "u": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
 "ts": 1798460674000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-"u": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-"ts": 1798460298000
 },
 {
 "k": "bbc",
@@ -782,22 +1014,6 @@
 "ts": 1798459620000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "US strikes on Cuba: The situation on the ground",
-"u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-"ts": 1798459532000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Bakers bemoan impossible cake designs inspired by AI",
-"u": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-"ts": 1798459219000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -806,52 +1022,12 @@
 "ts": 1798457230000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
-"u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-"ts": 1798456880000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Latest news bulletin | December 28th, 2026 – Midday",
 "u": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday",
 "ts": 1798455615000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-"u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-"ts": 1798455533000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-"u": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-"ts": 1798454117000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-"u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-"ts": 1798453655000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-"u": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-"ts": 1798453037000
 },
 {
 "k": "eur",
@@ -870,20 +1046,20 @@
 "ts": 1798452840000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Will Serbia’s New Government Take On Russia?",
-"u": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-"ts": 1798452786000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
 "h": "Egypt: Mada Masr case highlights press freedom crackdown",
 "u": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf",
 "ts": 1798452420000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+"u": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+"ts": 1798451800000
 },
 {
 "k": "npr",
@@ -926,22 +1102,6 @@
 "ts": 1798449840000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-"u": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-"ts": 1798448825000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-"u": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-"ts": 1798446674000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -953,7 +1113,7 @@
 "k": "npr",
 "o": "NPR",
 "t": "politics",
-"h": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+"h": "Trump says 'we're not finished' after U.S. strikes Cuba",
 "u": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
 "ts": 1798446042000
 },
@@ -974,18 +1134,10 @@
 "ts": 1798443060000
 },
 {
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "U.S. launches strikes against Cuba, Trump announces",
-"u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-"ts": 1798442220000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
-"h": "Japan executes man who stabbed 19 people in a care home",
+"h": "Japan executes man who stabbed 19 people to death in a care home",
 "u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
 "ts": 1798442127000
 },
@@ -1004,14 +1156,6 @@
 "h": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
 "u": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
 "ts": 1798440012000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-"u": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-"ts": 1798439516000
 },
 {
 "k": "sky",
@@ -1036,14 +1180,6 @@
 "h": "Trump refuses to sign chip export controls but lets them become law",
 "u": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
 "ts": 1798436373000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Cyclone threat passes as heavy rain lashes far north Queensland",
-"u": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-"ts": 1798434236000
 },
 {
 "k": "gdn",
@@ -1190,28 +1326,12 @@
 "ts": 1798409700000
 },
 {
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Indian nun who accused a bishop of rape launches a clothing brand",
-"u": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-"ts": 1798408876000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
 "u": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
 "ts": 1798406244000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-"u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-"ts": 1798405930000
 },
 {
 "k": "sky",
@@ -1260,14 +1380,6 @@
 "h": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
 "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
 "ts": 1798399942000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-"u": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-"ts": 1798398458000
 },
 {
 "k": "gdn",
@@ -1406,30 +1518,6 @@
 "ts": 1798381483000
 },
 {
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Look Back at 2026: Top headlines month-by-month",
-"u": "https://www.cbsnews.com/video/look-back-at-2026-top-headlines-month-by-month/",
-"ts": 1798381397000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Almanac: December 27",
-"u": "https://www.cbsnews.com/video/almanac-december-27-2026/",
-"ts": 1798381083000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "12/27: Sunday Morning",
-"u": "https://www.cbsnews.com/video/122726-sunday-morning/",
-"ts": 1798380000000
-},
-{
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
@@ -1478,14 +1566,6 @@
 "ts": 1798370839000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 27th, 2026 – Midday",
-"u": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
-"ts": 1798369215000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -1508,22 +1588,6 @@
 "h": "How Ukraine Is Fighting Russia Around the World",
 "u": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
 "ts": 1798365660000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-"u": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-"ts": 1798364955000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "At least 31 police officers injured as anti-government protests continue in Israel",
-"u": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
-"ts": 1798364374000
 },
 {
 "k": "bbc",
@@ -1550,76 +1614,12 @@
 "ts": 1798360391000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-"u": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-"ts": 1798359277000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
 "u": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
 "ts": 1798354846000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-"u": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-"ts": 1798354844000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Israel says it targeted Hezbollah's chief of staff in strike",
-"u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-"ts": 1798347012000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-"u": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-"ts": 1798329783000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Hezbollah blocks roads to Beirut airport, flights canceled",
-"u": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf",
-"ts": 1798327680000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Korean food is having a global moment - but is struggling at home",
-"u": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-"ts": 1798326352000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-"u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-"ts": 1798320632000
-},
-{
-"k": "tc",
-"o": "TechCrunch",
-"t": "ai",
-"h": "Study finds AI chatbots abandon safe medical advice when users push back",
-"u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-"ts": 1798309512000
 }
 ]
 }
