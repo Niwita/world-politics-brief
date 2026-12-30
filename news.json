@@ -1,17 +1,705 @@
 {
-"updated": 1798600116299,
+"updated": 1798628383325,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Netanyahu refusing to leave prime minister's residence, citing security",
+"u": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+"ts": 1798628295000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+"u": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+"ts": 1798627758000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Confetti fills Times Square ahead of New Year's Eve",
+"u": "https://www.euronews.com/video/2026/12/30/confetti-fills-times-square-ahead-of-new-years-eve",
+"ts": 1798627665000
+},
+{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Google says cutting-edge AI code stolen in Christmas hack",
 "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-"ts": 1798599957000
+"ts": 1798627655000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+"u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+"ts": 1798627606000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Five moments that defined the U.S.-Cuba relationship",
+"u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+"ts": 1798627500000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+"u": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+"ts": 1798627239000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Co-pilot who survived Nigeria plane crash dies in hospital",
+"u": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+"ts": 1798626518000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+"u": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+"ts": 1798625779000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Amsterdam protesters condemn US military strikes on Cuba",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+"ts": 1798625746000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
+"u": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
+"ts": 1798625337000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+"u": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+"ts": 1798625094000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+"u": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+"ts": 1798624984000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
+"u": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+"ts": 1798624880000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+"u": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+"ts": 1798624807000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+"u": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+"ts": 1798624756000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+"u": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+"ts": 1798624622000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Adoption rights campaigner Philomena Lee dies",
+"u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+"ts": 1798624451000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+"u": "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia",
+"ts": 1798623930000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Historian shares what Cubans want for the island's future",
+"u": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+"ts": 1798623749000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Tanker hit at Saudi Arabian port",
+"u": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+"ts": 1798623245000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+"u": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+"ts": 1798623210000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Widespread power cuts as Russia strikes ahead of truce",
+"u": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+"ts": 1798623118000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Ukraine: Blasts ring out across Kyiv",
+"u": "https://www.france24.com/en/ukraine-blasts-ring-out-across-kyiv",
+"ts": 1798623039000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Donald Trump defends Cuba strikes at Summit",
+"u": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+"ts": 1798622973000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Cuban diaspora reacts to strikes",
+"u": "https://www.france24.com/en/cuban-diaspora-reacts-to-strikes",
+"ts": 1798622914000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+"u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+"ts": 1798622215000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
+"u": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records",
+"ts": 1798621908000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Russian attacks on Ukraine kill at least one, trap miners underground",
+"u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+"ts": 1798621803000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "France's National Assembly website down after cyberattack",
+"u": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+"ts": 1798621685000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+"ts": 1798621249000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
+"u": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+"ts": 1798621216000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "From Saddam to Khamenei, the US has learned little about regime change",
+"u": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+"ts": 1798621200000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+"u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+"ts": 1798620962000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
+"u": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
+"ts": 1798620619000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Two US fighter jets collide on airport runway",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+"ts": 1798620190000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Thousands carry flaming torches through Edinburgh to kick off Hogmanay",
+"u": "https://www.euronews.com/video/2026/12/30/thousands-carry-flaming-torches-through-edinburgh-to-kick-off-hogmanay",
+"ts": 1798620057000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "How has 20 years in the EU changed Bulgaria and Romania?",
+"u": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf",
+"ts": 1798619280000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "2026 Was a Year of Gold-Fueled Chaos",
+"u": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+"ts": 1798619185000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+"u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+"ts": 1798619119000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Hacker copied code for two Gemini AI models, Google says",
+"u": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+"ts": 1798618575000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "In 2026, everyone could block and no one could build",
+"u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+"ts": 1798618185000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Dune to show in China after premiere cancelled over Dalai Lama row",
+"u": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+"ts": 1798618057000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Turkiye says Russian-made S-400 missile systems have left the country",
+"u": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+"ts": 1798617996000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+"u": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+"ts": 1798617613000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Israel considers 427 new settlement homes in occupied West Bank",
+"u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+"ts": 1798617571000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+"u": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+"ts": 1798617319000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Landmark EU anti-deforestation law takes effect",
+"u": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+"ts": 1798616620000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Afro-Brazilian worshippers honour sea goddess Yemanjá on Copacabana beach",
+"u": "https://www.euronews.com/video/2026/12/30/afro-brazilian-worshippers-honour-sea-goddess-yemanja-on-copacabana-beach",
+"ts": 1798616551000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+"u": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+"ts": 1798616487000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US mother arrested for leaving baby alone in car while shopping",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+"ts": 1798616423000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Trump says US talking to Cuba 'on daily basis' after strikes",
+"u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+"ts": 1798616068000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "As a crypto millionaire eyes its coast, Nevis debates its future",
+"u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+"ts": 1798615745000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+"u": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+"ts": 1798615448000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+"u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+"ts": 1798615255000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Peru deploys helicopters to rescue people amid record El Nino rains",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
+"ts": 1798615231000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Vikings lead traditional torchlight procession in Scotland",
+"u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
+"ts": 1798615196000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+"u": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+"ts": 1798614780000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+"u": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+"ts": 1798614560000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Resident suspected of causing deliberate blast in fatal building collapse",
+"u": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+"ts": 1798614240000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+"u": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
+"ts": 1798613998000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
+"u": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
+"ts": 1798613995000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "New Zealand denied historic Test series win over Australia by rain",
+"u": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+"ts": 1798613811000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Ripple Effects From the Cuba Strikes",
+"u": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+"ts": 1798611968000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+"u": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+"ts": 1798611002000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+"u": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+"ts": 1798610755000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "'The space mission that's kept me awake at night'",
+"u": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+"ts": 1798610725000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "US isolated as UN security council members condemn attack on Cuba",
+"u": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+"ts": 1798610702000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Google says hackers stole code from Gemini AI models",
+"u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+"ts": 1798610632000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | December 30th, 2026 – Morning",
+"u": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning",
+"ts": 1798610432000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+"u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+"ts": 1798609599000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+"u": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+"ts": 1798609244000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+"u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+"ts": 1798608691000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+"u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+"ts": 1798608600000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+"u": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+"ts": 1798608246000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+"u": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+"ts": 1798606921000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+"u": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+"ts": 1798606866000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Lebanon’s video game developers on a quest to remake their country",
+"u": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+"ts": 1798606811000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+"u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+"ts": 1798606765000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
+"u": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+"ts": 1798606700000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "China nearing completion of new military runway in disputed South China Sea",
+"u": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+"ts": 1798603210000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+"u": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+"ts": 1798603146000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Long Before Castro, Dictators Ruled Cuba",
+"u": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+"ts": 1798603134000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+"u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+"ts": 1798602936000
+},
+{
+"k": "sky",
+"o": "Sky News",
+"t": "politics",
+"h": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+"u": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
+"ts": 1798601700000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+"u": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+"ts": 1798601511000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+"u": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+"ts": 1798600820000
 },
 {
 "k": "nyt",
@@ -22,30 +710,6 @@
 "ts": 1798599545000
 },
 {
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-"u": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-"ts": 1798599503000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-"u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-"ts": 1798598128000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-"u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-"ts": 1798597836000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -54,26 +718,10 @@
 "ts": 1798597716000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Nigerian presidential candidate pledges to restore fuel subsidies",
-"u": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-"ts": 1798597180000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-"u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-"ts": 1798596763000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Opponents of Congo President released from 20 year prison sentence",
+"h": "Opponents of Congo president released from 20-year prison sentence",
 "u": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
 "ts": 1798596723000
 },
@@ -97,25 +745,17 @@
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
-"h": "Cuba backlash puts distance between US and European allies",
-"u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-"ts": 1798594391000
+"h": "India's biggest corporate feuds that went public in 2026",
+"u": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+"ts": 1798594810000
 },
 {
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
-"h": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-"u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-"ts": 1798593688000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-"u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-"ts": 1798593205000
+"h": "Cuba backlash at UN meeting puts distance between US and European allies",
+"u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+"ts": 1798594391000
 },
 {
 "k": "nyt",
@@ -137,41 +777,9 @@
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+"h": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
 "u": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
 "ts": 1798592392000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-"u": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-"ts": 1798592341000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Muslims in German town to lose prayer space after AfD resolution",
-"u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-"ts": 1798592216000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Adoption rights campaigner Philomena Lee dies aged 93",
-"u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-"ts": 1798591622000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-"u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-"ts": 1798591512000
 },
 {
 "k": "cbs",
@@ -214,54 +822,6 @@
 "ts": 1798588946000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-"u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-"ts": 1798588868000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-"u": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-"ts": 1798588810000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
-"u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-"ts": 1798588800000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Astronauts complete spacewalk to repair ISS cooling system",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-"ts": 1798588714000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-"u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-"ts": 1798587892000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-"u": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-"ts": 1798587723000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -270,28 +830,12 @@
 "ts": 1798587000000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-"u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-"ts": 1798586689000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
 "h": "We dug, we pestered, we published: our favorite scoops of 2026",
 "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
 "ts": 1798586636000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Palestinian-American father held in Israel’s Ofer prison without charge",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-"ts": 1798585928000
 },
 {
 "k": "gdn",
@@ -342,28 +886,12 @@
 "ts": 1798582189000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-"u": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-"ts": 1798580697000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "Trump plans to ban money transfers from the US to Somalia",
+"h": "Trump administration plans to ban money transfers from US to Somalia",
 "u": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
 "ts": 1798580687000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "US isolated as UN security council members condemn attack on Cuba",
-"u": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-"ts": 1798580669000
 },
 {
 "k": "npr",
@@ -374,14 +902,6 @@
 "ts": 1798580484000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Hezbollah supporters block Beirut roads over push to disarm group",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-"ts": 1798580398000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -390,36 +910,12 @@
 "ts": 1798580072000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Driver rescued alive after four days buried under snow in Kashmir",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-"ts": 1798579075000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-"u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-"ts": 1798579074000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
 "h": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
 "u": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
 "ts": 1798579007000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Over 5,700 people died trying to reach Spain this year, aid group says",
-"u": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-"ts": 1798578391000
 },
 {
 "k": "dw",
@@ -446,30 +942,6 @@
 "ts": 1798578094000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Why a white man is fighting to keep a Caribbean island Black",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-"ts": 1798577122000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Why has Trump attacked Cuba now?",
-"u": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-"ts": 1798576966000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Ripple Effects From the Cuba Strikes",
-"u": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-"ts": 1798576951000
-},
-{
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
@@ -486,22 +958,6 @@
 "ts": 1798575300000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-"u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-"ts": 1798575037000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-"u": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-"ts": 1798574857000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -510,44 +966,12 @@
 "ts": 1798574640000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-"u": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-"ts": 1798574517000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "‘Hands off Cuba’: Protests continue over US air strikes",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-"ts": 1798574496000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "MSF suspends South Sudan clinics after staff attacks",
-"u": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-"ts": 1798574483000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
 "h": "8,000-year-old cave art under threat from mining boom in Turkey",
 "u": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
 "ts": 1798574481000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Several Cuban Activists Arrested After U.S. Strike",
-"u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-"ts": 1798574041000
 },
 {
 "k": "nyt",
@@ -574,52 +998,12 @@
 "ts": 1798573186000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Why has the US struck Cuba and what do we know so far?",
-"u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-"ts": 1798572398000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "UN Security Council members spar over US strike on Cuba, international law",
-"u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-"ts": 1798571705000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Israel joining UNICEF board despite killing over 20,000 children",
-"u": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-"ts": 1798571608000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
 "u": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
 "ts": 1798571483000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-"u": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-"ts": 1798570659000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US envoy likens Cuba to Houthis at emergency UN meeting",
-"u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-"ts": 1798570372000
 },
 {
 "k": "f24",
@@ -630,12 +1014,12 @@
 "ts": 1798570203000
 },
 {
-"k": "cbs",
-"o": "CBS News",
+"k": "bbc",
+"o": "BBC News",
 "t": "politics",
-"h": "Netanyahu refusing to leave prime minister's residence, citing security",
-"u": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-"ts": 1798569604000
+"h": "Why US strike on Cuba won't play out like its attack on Venezuela",
+"u": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+"ts": 1798569325000
 },
 {
 "k": "f24",
@@ -686,22 +1070,6 @@
 "ts": 1798565515000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-"u": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-"ts": 1798565460000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-"u": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-"ts": 1798564920000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
@@ -750,14 +1118,6 @@
 "ts": 1798563626000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "New AI tool spots heart inflammation years before it can cause heart attack",
-"u": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-"ts": 1798563603000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
@@ -779,7 +1139,7 @@
 "t": "politics",
 "h": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
 "u": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-"ts": 1798562862000
+"ts": 1798562863000
 },
 {
 "k": "f24",
@@ -878,14 +1238,6 @@
 "ts": 1798559460000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Cuba: Protests against US strikes held around the world",
-"u": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-"ts": 1798559119000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
@@ -916,46 +1268,6 @@
 "h": "Who decides which African stories gain global visibility?",
 "u": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-rdf",
 "ts": 1798557900000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "How the rivalry between the US and Cuba began",
-"u": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-"ts": 1798556568000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "From wildfires to floods: The growing cost of the climate crisis",
-"u": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
-"ts": 1798555766000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Russian strikes kill three in battered southern Ukrainian city",
-"u": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-"ts": 1798555657000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Crans-Montana fire: One year on, survivors struggle to rebuild",
-"u": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
-"ts": 1798555602000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-"u": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-"ts": 1798555392000
 },
 {
 "k": "cbs",
@@ -1022,28 +1334,20 @@
 "ts": 1798552436000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-"u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-"ts": 1798552350000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "US strike on Havana in maps and images",
-"u": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-"ts": 1798551292000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "Trump faces backlash for Cuba strikes",
 "u": "https://www.cbsnews.com/video/trump-faces-backlash-for-cuba-strikes/",
 "ts": 1798550940000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Cartwheels, breaking and nunchuck-style ropes: China's rope skipping goes acrobatic",
+"u": "https://www.euronews.com/video/2026/12/29/cartwheels-breaking-and-nunchuck-style-ropes-chinas-rope-skipping-goes-acrobatic",
+"ts": 1798550162000
 },
 {
 "k": "nyt",
@@ -1054,22 +1358,6 @@
 "ts": 1798549380000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Two astronauts complete third spacewalk to fix broken ISS pump",
-"u": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
-"ts": 1798548564000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "A decade at the helm of the UN: Assessing Guterres's legacy",
-"u": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
-"ts": 1798548233000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
@@ -1078,28 +1366,12 @@
 "ts": 1798547338000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-"u": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
-"ts": 1798547331000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
 "h": "Hasina's failed return poses a dilemma for India",
 "u": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
 "ts": 1798547040000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "US strikes Cuba: The most significant military escalation since the 1960s?",
-"u": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-"ts": 1798546682000
 },
 {
 "k": "eur",
@@ -1123,14 +1395,6 @@
 "t": "politics",
 "h": "A rare near-apology from Putin – but was Finland incursion really an accident?",
 "u": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-"ts": 1798546125000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-"u": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
 "ts": 1798546125000
 },
 {
@@ -1214,46 +1478,6 @@
 "ts": 1798539913000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Chilean protesters clash with police over river pollution",
-"u": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
-"ts": 1798539624000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-"u": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party",
-"ts": 1798539469000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-"u": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-"ts": 1798538506000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-"u": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-"ts": 1798538440000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-"u": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-"ts": 1798538400000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
@@ -1265,25 +1489,9 @@
 "k": "npr",
 "o": "NPR",
 "t": "politics",
-"h": "Morning news brief",
-"u": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-"ts": 1798537494000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "U.S. strike on Cuba draws global criticism",
-"u": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-"ts": 1798537485000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "An 11-year-old boy is Mongolia's new spiritual leader",
-"u": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-"ts": 1798537085000
+"h": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+"u": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+"ts": 1798538400000
 },
 {
 "k": "gdn",
@@ -1310,28 +1518,12 @@
 "ts": 1798532375000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Greek capital glows as thousands release lanterns into the sky",
-"u": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
-"ts": 1798531373000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
 "h": "Russia targeting U.K. banks could impact Americans, experts warn",
 "u": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
 "ts": 1798529123000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-"u": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-"ts": 1798528642000
 },
 {
 "k": "gdn",
@@ -1342,52 +1534,12 @@
 "ts": 1798524042000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 29th, 2026 – Morning",
-"u": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning",
-"ts": 1798524033000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "2026 Was a Year of Gold-Fueled Chaos",
-"u": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
-"ts": 1798520482000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-"u": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
-"ts": 1798519964000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-"u": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-"ts": 1798512568000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Democrats push war powers measure after Trump's strikes on Cuba",
 "u": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
 "ts": 1798508470000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Bombs and severed ties: What's next after US strikes on Cuba?",
-"u": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-"ts": 1798506107000
 },
 {
 "k": "cbs",
@@ -1438,28 +1590,12 @@
 "ts": 1798500600000
 },
 {
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-"u": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-"ts": 1798497594000
-},
-{
 "k": "tc",
 "o": "TechCrunch",
 "t": "ai",
 "h": "AI’s gift to workers in 2027 could be more security holes to patch",
 "u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
 "ts": 1798497028000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-"u": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-"ts": 1798496101000
 },
 {
 "k": "cbs",
@@ -1486,44 +1622,12 @@
 "ts": 1798489981000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Kashmir hit by heaviest snowfall in a decade, disrupting travel",
-"u": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel",
-"ts": 1798488470000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "How we got here: 7 moments that explain US-Cuba relations",
 "u": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
 "ts": 1798487522000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "11-storey building collapses onto busy Istanbul highway",
-"u": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
-"ts": 1798487088000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-"u": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-"ts": 1798485034000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
-"u": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
-"ts": 1798484328000
 },
 {
 "k": "sky",
@@ -1550,28 +1654,12 @@
 "ts": 1798478206000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 28th, 2026 – Evening",
-"u": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening",
-"ts": 1798477226000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
 "h": "I’m ready to hand my inbox over to AI",
 "u": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
 "ts": 1798475584000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "EU urges Trump to show restraint after US strikes on Cuba",
-"u": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
-"ts": 1798475270000
 },
 {
 "k": "vrg",
@@ -1620,78 +1708,6 @@
 "h": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
 "u": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
 "ts": 1798462820000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Are Kurdish gains unraveling across the Middle East?",
-"u": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
-"ts": 1798452840000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-"u": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-"ts": 1798451800000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Extreme snowfall kills at least nine in Kashmir region",
-"u": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-"ts": 1798450610000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Japan executes man who stabbed 19 people to death in a care home",
-"u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-"ts": 1798442127000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-"u": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-"ts": 1798440012000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-"u": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-"ts": 1798439221000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-"u": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-"ts": 1798439100000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-"u": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-"ts": 1798434010000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Serbia's student-led movement declares victory in presidential election",
-"u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-"ts": 1798427433000
 }
 ]
 }
