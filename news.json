@@ -1,31 +1,463 @@
 {
-"updated": 1798858737085,
+"updated": 1798883763650,
 "feeds_ok": 14,
 "feeds_failed": [
 "vb"
 ],
 "items": [
 {
-"k": "cbs",
-"o": "CBS News",
+"k": "eur",
+"o": "Euronews",
 "t": "politics",
-"h": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-"u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-"ts": 1798858637000
+"h": "Cuba calls drones targeted in US strikes 'purely defensive'",
+"u": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+"ts": 1798883402000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Colombia’s president says strike on drug trafficking group kills 31",
+"u": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+"ts": 1798883293000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Here’s the latest.",
+"u": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
+"ts": 1798883172000
 },
 {
 "k": "gdn",
 "o": "The Guardian",
 "t": "politics",
-"h": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+"h": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
 "u": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-"ts": 1798857784000
+"ts": 1798883152000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Iran Retaliates After Widespread U.S.-Israeli Strikes",
+"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+"ts": 1798883126000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "What We Know About the U.S.-Israeli Strikes, and Iran’s Retaliation",
+"u": "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
+"ts": 1798883102000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+"u": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+"ts": 1798883028000
 },
 {
 "k": "f24",
 "o": "France 24",
 "t": "politics",
-"h": "US and Israel launch strikes on Iran",
+"h": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+"u": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+"ts": 1798882867000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "What we know about US and Israel's latest strikes on Iran",
+"u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+"ts": 1798882412000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+"u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+"ts": 1798881383000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iran pledges military response after new US-Israel attacks on key officials",
+"u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+"ts": 1798880592000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+"u": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+"ts": 1798880495000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Photos: Iranians rally against new wave of US and Israeli strikes",
+"u": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+"ts": 1798880270000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "From asylum rules to citizenship: How Europe has changed for migrants",
+"u": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+"ts": 1798879920000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+"ts": 1798879727000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+"u": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+"ts": 1798879368000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iranians take to streets in show of defiance following US-Israel strikes",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+"ts": 1798879022000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+"u": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+"ts": 1798878793000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+"ts": 1798878760000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US-Israeli strikes hit cities across Iran as casualties mount",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+"ts": 1798877586000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "January transfer window 2027: Targets, clubs, dates and more",
+"u": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+"ts": 1798877413000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+"u": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+"ts": 1798877345000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+"u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+"ts": 1798877215000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+"u": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+"ts": 1798877000000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+"u": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+"ts": 1798876871000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Children among the dead as US-Israeli strikes hit Iranian homes",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+"ts": 1798876655000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+"u": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+"ts": 1798876089000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+"u": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+"ts": 1798875624000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+"u": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+"ts": 1798874760000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+"u": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+"ts": 1798873802000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "31 killed in Colombian military strike on drug-trafficking group",
+"u": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+"ts": 1798873366000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+"u": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
+"ts": 1798873282000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+"u": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+"ts": 1798873226000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+"u": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+"ts": 1798873206000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Trump wants all of Latin America to do as he says",
+"u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+"ts": 1798872913000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+"u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+"ts": 1798872792000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+"u": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+"ts": 1798872527000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+"u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+"ts": 1798870446000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+"u": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+"ts": 1798869751000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+"u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+"ts": 1798869682000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+"u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+"ts": 1798869679000
+},
+{
+"k": "eur",
+"o": "Euronews",
+"t": "politics",
+"h": "Latest news bulletin | January 2nd, 2027 – Morning",
+"u": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-morning",
+"ts": 1798869632000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+"u": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+"ts": 1798869573000
+},
+{
+"k": "cbs",
+"o": "CBS News",
+"t": "politics",
+"h": "U.S. releases report on Iran's \"efforts to target US officials\"",
+"u": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+"ts": 1798869144000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Why did Trump attack Iran now?",
+"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+"ts": 1798868856000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "Lamine Yamal available for Barcelona derby after month out with injury",
+"u": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+"ts": 1798868263000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+"u": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+"ts": 1798864973000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "Live: US embassy in Riyadh hit by drones as Iran launches counterattack on US and Israel",
+"u": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+"ts": 1798864896000
+},
+{
+"k": "alj",
+"o": "Al Jazeera",
+"t": "politics",
+"h": "US and Israel attack Iran again: What we know so far",
+"u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+"ts": 1798864553000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "What I Saw at the Cuban Site Bombed by the U.S.",
+"u": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+"ts": 1798863489000
+},
+{
+"k": "gdn",
+"o": "The Guardian",
+"t": "politics",
+"h": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+"u": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+"ts": 1798861926000
+},
+{
+"k": "npr",
+"o": "NPR",
+"t": "politics",
+"h": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+"u": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+"ts": 1798861104000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+"u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+"ts": 1798861039000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+"u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+"ts": 1798860533000
+},
+{
+"k": "nyt",
+"o": "The New York Times",
+"t": "politics",
+"h": "Trump says he will hold a news conference Saturday morning.",
+"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+"ts": 1798859468000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+"u": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+"ts": 1798857232000
+},
+{
+"k": "f24",
+"o": "France 24",
+"t": "politics",
+"h": "US and Israel relaunch campaign against Iran and target key leaders",
 "u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
 "ts": 1798856963000
 },
@@ -51,15 +483,7 @@
 "t": "politics",
 "h": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
 "u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-"ts": 1798855724000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-"u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-"ts": 1798855560000
+"ts": 1798855725000
 },
 {
 "k": "f24",
@@ -73,65 +497,9 @@
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
-"h": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-"ts": 1798855304000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Inside Ukraine’s Largest Counteroffensive of the Year",
-"u": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-"ts": 1798854811000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
 "h": "Kuwait says it is intercepting missile attacks from Iran.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
-"ts": 1798854740000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-"u": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-"ts": 1798854729000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Saudi Arabia urges de-escalation.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
-"ts": 1798854624000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Renewed strikes follow a rushed entry into war.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-"ts": 1798854607000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Jordan says it is facing a missile attack.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
-"ts": 1798854569000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Democrats threaten to withhold funding over war.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
-"ts": 1798854553000
+"u": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+"ts": 1798854741000
 },
 {
 "k": "nyt",
@@ -145,65 +513,9 @@
 "k": "nyt",
 "o": "The New York Times",
 "t": "politics",
-"h": "Trump says he will hold a news conference Saturday morning.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
-"ts": 1798854517000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
 "h": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
 "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
 "ts": 1798854452000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-"ts": 1798853416000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-"ts": 1798853348000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Reports of deaths and injuries begin to surface in Iranian media.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-"ts": 1798853157000
-},
-{
-"k": "nyt",
-"o": "The New York Times",
-"t": "politics",
-"h": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-"u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-"ts": 1798852819000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "California hit by flash floods on New Year’s Day",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-"ts": 1798852029000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Uganda’s Mount Elgon families fight to keep their land",
-"u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-"ts": 1798851324000
 },
 {
 "k": "gdn",
@@ -214,20 +526,12 @@
 "ts": 1798849816000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "f24",
+"o": "France 24",
 "t": "politics",
-"h": "Explosions reported in Tel Aviv and Jerusalem",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-"ts": 1798849483000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-"u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-"ts": 1798848000000
+"h": "US and Israel launch new strikes on Iran as Tehran fires back",
+"u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
+"ts": 1798848853000
 },
 {
 "k": "npr",
@@ -241,25 +545,9 @@
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
-"h": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+"h": "US and Israel launch strikes against Iran as war resumes across region",
 "u": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
 "ts": 1798847022000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-"u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-"ts": 1798846966000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Trump says US and Israel have resumed strikes on Iran",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-"ts": 1798846960000
 },
 {
 "k": "nyt",
@@ -270,22 +558,6 @@
 "ts": 1798846685000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-"u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-"ts": 1798846645000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-"u": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-"ts": 1798846377000
-},
-{
 "k": "cbs",
 "o": "CBS News",
 "t": "politics",
@@ -294,28 +566,12 @@
 "ts": 1798846200000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Iran fires missiles after new joint US-Israeli attack",
-"u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-"ts": 1798845296000
-},
-{
 "k": "npr",
 "o": "NPR",
 "t": "politics",
 "h": "Avalanches kill dozens in the Indian Himalayas",
 "u": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
 "ts": 1798845228000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "UK migrant crossings fall to lowest level in six years in 2026",
-"u": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-"ts": 1798843962000
 },
 {
 "k": "nyt",
@@ -332,14 +588,6 @@
 "h": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
 "u": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
 "ts": 1798843369000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Did Iran supply Cuba with drones? What we know about US claims",
-"u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-"ts": 1798842770000
 },
 {
 "k": "bbc",
@@ -382,28 +630,12 @@
 "ts": 1798840518000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Several injured after truck explodes in New York",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-"ts": 1798840192000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
 "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
 "ts": 1798840127000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "New year storm hits California",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-"ts": 1798839966000
 },
 {
 "k": "f24",
@@ -422,22 +654,6 @@
 "ts": 1798838907000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "French police investigate new year explosion that injured dozens",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-"ts": 1798838874000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Goma residents cling to hope for 2027 amid persistent insecurity",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-"ts": 1798836070000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
@@ -452,14 +668,6 @@
 "h": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
 "u": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
 "ts": 1798835115000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-"u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-"ts": 1798834714000
 },
 {
 "k": "nyt",
@@ -478,44 +686,12 @@
 "ts": 1798833780000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Thousands take part in Dutch new year dive into sea",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-"ts": 1798833643000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-"u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-"ts": 1798833545000
-},
-{
 "k": "bbc",
 "o": "BBC News",
 "t": "politics",
 "h": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
 "u": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
 "ts": 1798833152000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-"u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-"ts": 1798831424000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Venezuelan opposition leader Machado calls for protests demanding elections",
-"u": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-"ts": 1798830902000
 },
 {
 "k": "nyt",
@@ -534,12 +710,12 @@
 "ts": 1798828856000
 },
 {
-"k": "alj",
-"o": "Al Jazeera",
+"k": "gdn",
+"o": "The Guardian",
 "t": "politics",
-"h": "What might happen if the global cost of living crisis continues?",
-"u": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-"ts": 1798828622000
+"h": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+"u": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+"ts": 1798828120000
 },
 {
 "k": "eur",
@@ -548,14 +724,6 @@
 "h": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
 "u": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
 "ts": 1798828091000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-"u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-"ts": 1798827544000
 },
 {
 "k": "bbc",
@@ -588,14 +756,6 @@
 "h": "How to regain control of your feed if you’re sticking with social media",
 "u": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
 "ts": 1798826400000
-},
-{
-"k": "alj",
-"o": "Al Jazeera",
-"t": "politics",
-"h": "Cuba relying on China to develop drones, US intel assessment claims",
-"u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-"ts": 1798825333000
 },
 {
 "k": "bbc",
@@ -918,28 +1078,12 @@
 "ts": 1798804249000
 },
 {
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "In pictures: World rings in new year with spectacular celebrations",
-"u": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-"ts": 1798804027000
-},
-{
 "k": "f24",
 "o": "France 24",
 "t": "politics",
 "h": "Six civilians killed in Ukraine truce",
 "u": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
 "ts": 1798803844000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "14 killed in Israeli strikes on Gaza",
-"u": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-"ts": 1798803792000
 },
 {
 "k": "cbs",
@@ -1006,60 +1150,12 @@
 "ts": 1798797615000
 },
 {
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Crans Montana: Swiss bar fire remembered one year on",
-"u": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-"ts": 1798795832000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "A geopolitical outlook for 2027",
-"u": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-"ts": 1798795767000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Unifil begins final year in Lebanon",
-"u": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-"ts": 1798795728000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "Avalache in Indian Kashmir buries Himalaya village",
-"u": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-"ts": 1798795690000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "The world ushers in 2027 with fireworks and festivities",
-"u": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
-"ts": 1798795629000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
 "h": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
 "u": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
 "ts": 1798795626000
-},
-{
-"k": "f24",
-"o": "France 24",
-"t": "politics",
-"h": "15 injured since ceasefire began on December 30, Kyiv says",
-"u": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
-"ts": 1798795575000
 },
 {
 "k": "eur",
@@ -1076,6 +1172,14 @@
 "h": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
 "u": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
 "ts": 1798794021000
+},
+{
+"k": "dw",
+"o": "DW",
+"t": "politics",
+"h": "US raises tariffs on Canadian vehicles, auto parts",
+"u": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+"ts": 1798792620000
 },
 {
 "k": "eur",
@@ -1158,14 +1262,6 @@
 "ts": 1798782345000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-"u": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-"ts": 1798781262000
-},
-{
 "k": "eur",
 "o": "Euronews",
 "t": "politics",
@@ -1180,22 +1276,6 @@
 "h": "The year ahead: What the world can expect in 2027",
 "u": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
 "ts": 1798779600000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Trump raises US auto tariffs on Canada in trade war escalation",
-"u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-"ts": 1798776627000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "California's Rose Parade postponed for first time ever over relentless storm",
-"u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-"ts": 1798771388000
 },
 {
 "k": "eur",
@@ -1254,14 +1334,6 @@
 "ts": 1798759800000
 },
 {
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-"u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-"ts": 1798759227000
-},
-{
 "k": "vrg",
 "o": "The Verge",
 "t": "ai",
@@ -1276,6 +1348,14 @@
 "h": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
 "u": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
 "ts": 1798757118000
+},
+{
+"k": "bbc",
+"o": "BBC News",
+"t": "politics",
+"h": "Fireworks, drones and bell tolling at new year celebrations across the world",
+"u": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+"ts": 1798754494000
 },
 {
 "k": "sky",
@@ -1350,28 +1430,12 @@
 "ts": 1798741800000
 },
 {
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Rome's Capuchin crypt turns human bones into religious art",
-"u": "https://www.euronews.com/video/2026/12/31/romes-capuchin-crypt-turns-human-bones-into-religious-art",
-"ts": 1798741798000
-},
-{
 "k": "dw",
 "o": "DW",
 "t": "politics",
 "h": "India's space start-ups struggle to lift off commercially",
 "u": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
 "ts": 1798741320000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
-"u": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
-"ts": 1798739973000
 },
 {
 "k": "npr",
@@ -1388,14 +1452,6 @@
 "h": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
 "u": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
 "ts": 1798736953000
-},
-{
-"k": "eur",
-"o": "Euronews",
-"t": "politics",
-"h": "Latest news bulletin | December 31st, 2026 – Evening",
-"u": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening",
-"ts": 1798736426000
 },
 {
 "k": "dw",
@@ -1532,94 +1588,6 @@
 "h": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
 "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
 "ts": 1798711904000
-},
-{
-"k": "npr",
-"o": "NPR",
-"t": "politics",
-"h": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-"u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-"ts": 1798711012000
-},
-{
-"k": "dw",
-"o": "DW",
-"t": "politics",
-"h": "Ban on Czech beer? Government looks to restrict alcohol sales",
-"u": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
-"ts": 1798710480000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Trump signs legislation to ban Chinese cars from US market",
-"u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-"ts": 1798701623000
-},
-{
-"k": "bbc",
-"o": "BBC News",
-"t": "politics",
-"h": "Former Liberia vice-president ordered back to prison over drug charges",
-"u": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-"ts": 1798699732000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "After 30 years, is the ANC’s domination of South African politics fading?",
-"u": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-"ts": 1798696844000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Chinese engines are powering new wave of Russian drones, experts say",
-"u": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-"ts": 1798693243000
-},
-{
-"k": "gdn",
-"o": "The Guardian",
-"t": "politics",
-"h": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-"u": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-"ts": 1798693242000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
-"u": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
-"ts": 1798692271000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "Iran media broadcasts video that depicts Trump's assassination",
-"u": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
-"ts": 1798692060000
-},
-{
-"k": "cbs",
-"o": "CBS News",
-"t": "politics",
-"h": "Cuban leader says country will not \"surrender and kneel\" to U.S.",
-"u": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-"ts": 1798689780000
-},
-{
-"k": "sky",
-"o": "Sky News",
-"t": "politics",
-"h": "Microsoft boss reveals his 15 AI predictions for next year",
-"u": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-"ts": 1798686840000
 }
 ]
 }
